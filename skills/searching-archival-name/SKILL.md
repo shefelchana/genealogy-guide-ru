@@ -91,6 +91,12 @@ Question: where did the Feldgauz family of Tulchyn go after 1890? The person is 
 5. Every row is opened on the scan before it goes into the dossier; the inventory reference goes into the case list with "not digitised, checked on Commons and Inspector on <date>".
 Levels: residence in Odessa in 1897 🟡 (census row read on the scan; one person, family not yet linked); change of registration ⚪ until the file is read.
 
+## Lessons of 25.11–05.12.2026
+- **Results are collapsed per collection.** The results page shows collection groups; rows appear only after «Показать результаты здесь» ["show results here"]. The person expands every group before a zero is recorded.
+- **Ready-links page (the researcher's decision).** The agent builds a page of search URLs (one per surname/place variant, within the daily quota); the person opens each by hand; the agent may read a page the person has opened — no navigation, paging or clicks of its own. The search itself stays manual (section 4).
+- **Collections worth knowing:** Ukraine voter lists 1906–1930 (full name with patronymic, property qualification, address; the Duma-elector form may have **no age**; a **struck-through line = removed from the list**); Russian Medical Lists 1880–1924, indexed by place.
+- **Machine translation:** «Л. впр.» in the medical lists = «лекарь вольнопрактикующий» (free-practice physician); the site rendered it "military doctor". Read abbreviations from the scan.
+
 ## Answer format
 
 1. Coverage: what "Record books by place" shows for the place, with the date.

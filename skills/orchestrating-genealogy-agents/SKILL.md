@@ -157,3 +157,9 @@ In detail — the guide, "Process with agents", sections 10–12.
 - If an agent has nevertheless multiplied without asking, do not cut the work off midway: the loss from cutting off is often greater. Record the case, fix the task template, and keep that branch under control.
 
 See also the skills: `organizing-genealogy-research` (course of work when there are no agents), `verifying-genealogy-findings` (when a find is proven), `research-session-handoff` (how to save the agents' state between sessions), `search-logic-navigator` (what to do at a fork).
+
+## Lessons of 25.11–05.12.2026
+- **One browser agent at a time** in the researcher's browser: parallel agents reset each other's tab group. Run in parallel only agents without a browser (scans, files, open APIs).
+- **Sites whose terms forbid bots:** no agent queries them. The coordinator builds a page of ready search links; the researcher opens them by hand; the coordinator reads only the tabs the researcher opened.
+- **Stalled-questions review.** Give the question queue two columns: «Блокер проверен (дата)» ["blocker checked (date)"] and «Последний § досье» ["last dossier entry"]. Every week or two re-check every technical blocker (login, block, not digitised, site down): questions often stay open months after the blocker is gone, or were already answered elsewhere in the dossier.
+- **Save order after each finding:** dossier → stop-point file → index → assistant memory → commit by file name. **Never `git add -A` / `git add .`** in a research folder where raw DNA files or match exports may lie; put raw genotype files in `.gitignore` from the start.

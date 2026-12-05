@@ -3,7 +3,7 @@
 # Tracing Your Ancestors: A Practical Guide
 ### Russian Empire, USSR, Jewish families, emigration — a search route, sources, and working with AI
 
-> Version 0.5.11, November 2026. The guide keeps growing; websites change — check the links.
+> Version 0.5.12, December 2026. The guide keeps growing; websites change — check the links.
 
 A guide for people who look for their relatives and information about them in documents: metrical books, revision lists, censuses, newspapers, military and emigration databases, cemeteries and DNA. The territory is the former Russian Empire and the USSR (Ukraine, Moldova/Bessarabia, Belarus, Russia, Poland, Lithuania) and emigration to the USA and Europe.
 
@@ -157,6 +157,17 @@ All skills are written in English; each description also lists Russian trigger p
 More details and limitations — [skills/README.md](../skills/README.md).
 
 **Via Agensi.** The skill pack is also on the Agensi marketplace (new skills reach it with a delay); an agent connected to Agensi loads the right skill by itself, with no files to install: [English edition](https://www.agensi.io/skills/jewish-genealogy-toolkit-english-russian-empire-ussr) (subscription with updates) or [one-time](https://www.agensi.io/skills/jewish-genealogy-toolkit-one-time-russian-empire-ussr); [Russian edition](https://www.agensi.io/skills/genealogy-toolkit-russian-edition-ussr-jewish-roots) (subscription) or [one-time](https://www.agensi.io/skills/genealogy-toolkit-russian-one-time-ussr-jewish-roots). Here on GitHub the skills stay free and open (CC BY 4.0).
+
+## What's new in 0.5.12
+
+Lessons from the author's research of 25 November – 5 December 2026; examples anonymised. Details are in the Russian chapters.
+
+- **Working with agents:** one browser agent at a time in the researcher's browser; sites whose terms forbid bots — the assistant builds a page of ready links, the person opens them, the assistant reads the opened tabs; save order after each find and no `git add -A` where raw DNA files lie; a stalled-questions review with "blocker checked (date)" and "last journal entry" columns.
+- **Access:** FamilySearch — at most ~100 frames per session; Commons `pageN-1280px` previews on 429; Russian regional EAIS portals accept only residential/mobile Russian IPs, not commercial VPNs; a whole-browser VPN breaks the AI extension — use per-site mode; official site connectors (MCP) instead of scraping.
+- **Reading and evidence:** surname false friends (a grain measure; a Jewish given name in Polish court records); registration ≠ residence before ~1850 and transfer records between kahals; candidate-parent age checks; two partial records plus one coincidence ≠ identity; collapsed result groups; «Л. впр.» = free-practice physician, not "military doctor".
+- **DNA:** 23andMe "relatives in common" shows only matches above ~55 cM with the second person; chromosome painting assigns a segment to a side; "Sephardic" in an Ashkenazi quarter is often a model artifact.
+- **Catalog (RU):** jankaby.com (Belarus), Źródła Cyfrowe (Polish court books, MCP connector), nashipredki.com, TreeLab (GEDCOM analysis); archival.name voter lists of Ukraine 1906–1930 and Russian Medical Lists 1880–1924.
+- **Skills:** "Lessons of 25.11–05.12.2026" in `open-sources-researcher`, `archive-researcher`, `verifying-genealogy-findings`, `dna-matches-across-platforms`, `orchestrating-genealogy-agents`, `genealogy-supervisor`, `searching-archival-name`.
 
 ## What's new in 0.5.11
 

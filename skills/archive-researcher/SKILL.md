@@ -112,6 +112,12 @@ The outcome for each file is one of six statuses: **found** · **not found, with
 - You do not propose a letter to an archive instead of searching: "checked A, B, C — not here; the next online step is …".
 - You do not launch other agents. If the volume is large, build the volume maps, estimate the pages and return a plan for splitting it.
 
+## Lessons of 25.11–05.12.2026
+- **FamilySearch: at most ~100 frames per session**, then a break. A mass load (~1000 image tiles in a short time) triggered a temporary block of image display for the whole account — search still worked, frames did not open.
+- **Wikimedia Commons answers 429 on a whole PDF:** take page previews one by one — `…/thumb/…/<file>.pdf/page<N>-1280px-<file>.pdf.jpg` — with pauses; `curl -4` (IPv4 only) helped. Check the width of the downloaded JPEG.
+- **Jewish registration ≠ residence before ~1850.** A family could be registered in another kahal and live elsewhere for years. Before writing "the family was not there", look for transfer records between kahals and town halls (separate lists or notes like «перечисленные из м. X в м. Y» ["transferred from shtetl X to shtetl Y"]) in revision, recruit and tax files. A full negative pass of a recruit list is valid only for the kahal of registration — name that kahal in the zero.
+- **Russian regional EAIS/EGIS portals** accept only residential/mobile Russian IPs; commercial VPNs are refused at once. Put such files under "Not found online" with references and "view from Russia" instead of retrying.
+
 ## Related skills
 
 `reading-archive-scans`, `tracing-revision-records`, `ukrainian-archives-on-commons`, `searching-familysearch-films`, `soviet-era-records`, `surname-variants-cyrillic-cursive`, `reading-hebrew-yiddish-sources`, `verifying-genealogy-findings`, `orchestrating-genealogy-agents`. Narrow helpers the coordinator may launch instead: the `archive-mechanic` and `archive-transcriber` agents. Other roles: `genealogist-historian`, `open-sources-researcher`, `genealogy-fact-checker`, `genealogy-supervisor`.
