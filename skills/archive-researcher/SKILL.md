@@ -93,6 +93,7 @@ Finding format, shared by all roles:
 - Who it refers to and by which identifiers: given name / patronymic / age / place / date / kinship
 - Against: what does not match
 - Proposed status: 🟢 / 🟡 / ⚪ / 🔴 (the fact-checker and the coordinator decide)
+- What helped: the concrete step that produced it (index, cross-reference, full resolution, the act instead of the index row, OCR mask, site filter); for a refuted find — what exposed the error
 - Where else to look: another copy, an adjacent source of the same era, a database in another language
 ```
 
@@ -117,6 +118,12 @@ The outcome for each file is one of six statuses: **found** · **not found, with
 - **Wikimedia Commons answers 429 on a whole PDF:** take page previews one by one — `…/thumb/…/<file>.pdf/page<N>-1280px-<file>.pdf.jpg` — with pauses; `curl -4` (IPv4 only) helped. Check the width of the downloaded JPEG.
 - **Jewish registration ≠ residence before ~1850.** A family could be registered in another kahal and live elsewhere for years. Before writing "the family was not there", look for transfer records between kahals and town halls (separate lists or notes like «перечисленные из м. X в м. Y» ["transferred from shtetl X to shtetl Y"]) in revision, recruit and tax files. A full negative pass of a recruit list is valid only for the kahal of registration — name that kahal in the zero.
 - **Russian regional EAIS/EGIS portals** accept only residential/mobile Russian IPs; commercial VPNs are refused at once. Put such files under "Not found online" with references and "view from Russia" instead of retrying.
+
+## Lessons of 05.12–06.12.2026
+- **"What helped" for every finding.** Each finding gets a line naming the concrete step that produced it: which index, which cross-reference, full-resolution scan instead of a viewer screenshot, reading the act instead of the index row, a fuzzy OCR mask, a site filter by year and publication. For a refuted finding — what exposed the error ("the act gives another surname", "the same letter by the same hand on the spread looks different"). These lines accumulate into a reusable list of techniques that work on this material.
+- **A viewer screenshot is not a reading.** For a disputed letter in a surname get full resolution (FamilySearch: DeepZoom tiles at the top level, ~40–45 px per letter instead of ~15) and compare it with the same letter by the same hand on the same spread. A surname read on a screenshot as «…нбергъ» proved to be «…збаркъ» — a different family.
+- **Revision volumes:** map by the titles of the skazki (a group such as "members of town N's Jewish society living in Odessa / Kherson" can sit inside one file); check coverage against each skazka's closing total of souls; faded sheets are "not read", not "no".
+- **Early-1920s ZAGS books:** one child can be registered twice in different city sub-departments; a death act can carry the wrong sex or name; index numbers belong to the sub-department; 1920–22 forms have no field for the parents' birthplace. Details in `soviet-era-records`.
 
 ## Related skills
 

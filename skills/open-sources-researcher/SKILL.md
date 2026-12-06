@@ -66,7 +66,7 @@ Your result is **all records of the person in open databases and print**, brough
 ## What decision is needed from the researcher (captcha, login, VPN, site terms) — item by item
 ```
 
-Screenshots and crops go in `crops-open/`. Finding format (shared by all roles): `### F-open-<No>.` with Source (database, collection, URL, record ID), Verbatim, Screenshot/crop, Reading, Who it refers to and by which identifiers, Against, Proposed status, Where else to look (see `archive-researcher` for the full block).
+Screenshots and crops go in `crops-open/`. Finding format (shared by all roles): `### F-open-<No>.` with Source (database, collection, URL, record ID), Verbatim, Screenshot/crop, Reading, Who it refers to and by which identifiers, Against, Proposed status, What helped, Where else to look (see `archive-researcher` for the full block).
 
 The outcome for each site or database is one of six statuses: **found** · **not found, with coverage** · **no document was due** · **lost** · **not digitised** · **the instrument did not answer** (with code 403/429/503/captcha and date; not a zero).
 
@@ -93,6 +93,14 @@ The outcome for each site or database is one of six statuses: **found** · **not
 - **False friends are not surname hits:** a surname may also be an ordinary word in the source's language (a German/Polish grain measure, a trade) or, in 18th-century Polish court records, a Jewish given name from which patronymic surnames later formed. Record such lines as ⚪ "word / given name, not surname".
 - **Two partial records + one coincidence ≠ identity:** the same given name and patronymic in city A (1912–1916) and in city B (1926–1931), linked by one address detail → 🟡 "probably the same", plus a list of what would prove it (age or birth year in both, occupation, relatives, a document naming both places).
 - **JavaScript sites** (e.g. the map-based Belarus index jankaby.com): a script without a browser sees an empty page shell — a technical zero, not a result.
+
+## Lessons of 05.12–06.12.2026
+- **"What helped" for every finding.** Each finding gets a line naming the concrete step that produced it: which index, which cross-reference, full-resolution scan instead of a viewer screenshot, reading the act instead of the index row, a fuzzy OCR mask, a site filter by year and publication. For a refuted finding — what exposed the error ("the act gives another surname", "the same letter by the same hand on the spread looks different"). These lines accumulate into a reusable list of techniques that work on this material.
+- **An AI-generated index row is a lead (📇).** On archival.name an index row gave a woman a surname that the act does not contain; another row gave a "father" with the right given name whose patronymic in the act showed a different man. Open and read the act before using the row.
+- **"The instrument did not answer" is not a zero.** «Память народа» answered 401 «проверка безопасности» ["security check"]; OBD Memorial returned an empty page shell. Log the code and date.
+- **Yad Vashem names API:** the server-side location filter returned 0 even for a control place. Fetch by surname and filter locally.
+- **«Открытый список» person pages** sit behind a browser challenge. Once the human passes it in their own browser, the assistant's tab in the same browser opens them; the agent never solves the challenge.
+- **Read a large full-text result set to the end** (Yandex Archive Search: the first 40 of 700 is not coverage), or narrow it with `&dateFrom=YYYY&dateTo=YYYY` and `&periodicalId=<id>`; log "read N of M".
 
 ## Related skills
 

@@ -85,6 +85,12 @@ Screen out by a second feature: given name and patronymic, estate and place of r
 - **Where coverage is rich:** metrical books of the Central State Archive of Moscow and the Moscow Region (peasant migrants with province, district, volost and village — a way to find which district held the village of a family story), the State Archive of Vologda Region (fond 496 — district metrical books of Vologda and part of Novgorod province), the State Archive of Novgorod Region (fond 480), Smolensk, Mordovia, Omsk. **St Petersburg metrical books and civil registry are not indexed** — a zero for St Petersburg means nothing.
 - **Villages with the same name:** the query "<village> <province>" over migrants' records lists every same-named village of the province with its district and volost — do this before choosing a parish.
 
+## Lessons of 05.12–06.12.2026
+- **Read a large result set to the END.** The first 40 of 700 is not coverage; log "read N of M".
+- **Filters in the URL:** `&dateFrom=YYYY&dateTo=YYYY` and `&periodicalId=<id>` address one publication and year; check on a control query that the filter took effect (see 4a).
+- **If `fetch` from the page fails, `XMLHttpRequest` from the same page may work** — in the human's logged-in tab, within the pace rules, never to bulk-copy the service.
+- **Senate notices («Сенатские объявления»):** a «разрешение» (lifting a prohibition) cites the year and article number of the original «запрещение» — go to that original for the property, the creditor and the place. The 1860 «запрещения» name merchants with their guild, the wife with her patronymic, and the town — a source for family links. Yandex lacks the 1855–1856 issues of «запрещения»: a zero for those years means nothing.
+
 ## 5. If the service is unavailable
 
 1. Tell your own dropped connections from a general breakdown: wait 10-15 minutes, open the service's home page in an ordinary tab. In October 2026 the search did not work at all for several days, then worked again.

@@ -176,6 +176,12 @@ The temptation "relatives lived next to each other, so the household numbers are
 
 Districts were redrawn in the provincial reform of 1775–1785 (many new districts appeared in 1777–1779). Before that a village of a later district could belong to another district or even another province, so its revisions I–III are kept with the records of the old unit — often in RGADA, fond 350 — not in the oblast archive of the new district. Check another researcher's claim ("there are no early revisions", "they are in archive X") against the headings of the files: which district each one names, year by year.
 
+## Lessons of 05.12–06.12.2026
+- **Map the volume by the titles of the skazki.** Groups such as "members of town N's Jewish society living in another city (Odessa, Kherson)" sit inside one file; without the map they go unread and part of the family "disappears".
+- **Check coverage by the closing totals** of each skazka: souls read = the total written by the clerk.
+- **A zero holds only with a coverage log.** Faded sheets are "not read", not "no".
+- **Southern Bessarabia 1856–1878** is outside Russian revisions altogether (Romanian civil registry) — see `genealogist-historian`.
+
 ## Odnodvortsy and state peasants (non-Jewish lines)
 
 Odnodvortsy are personally free descendants of the 16th–17th-century southern-frontier service people (dragoons, Cossacks, musketeers, pikemen). For them the ladder works better than for Jewish families: **surnames stand already in the 18th-century revisions**, and the lists often say where a wife came from and whose daughter she was.

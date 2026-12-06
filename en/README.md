@@ -3,7 +3,7 @@
 # Tracing Your Ancestors: A Practical Guide
 ### Russian Empire, USSR, Jewish families, emigration — a search route, sources, and working with AI
 
-> Version 0.5.12, December 2026. The guide keeps growing; websites change — check the links.
+> Version 0.5.13, December 2026. The guide keeps growing; websites change — check the links.
 
 A guide for people who look for their relatives and information about them in documents: metrical books, revision lists, censuses, newspapers, military and emigration databases, cemeteries and DNA. The territory is the former Russian Empire and the USSR (Ukraine, Moldova/Bessarabia, Belarus, Russia, Poland, Lithuania) and emigration to the USA and Europe.
 
@@ -157,6 +157,18 @@ All skills are written in English; each description also lists Russian trigger p
 More details and limitations — [skills/README.md](../skills/README.md).
 
 **Via Agensi.** The skill pack is also on the Agensi marketplace (new skills reach it with a delay); an agent connected to Agensi loads the right skill by itself, with no files to install: [English edition](https://www.agensi.io/skills/jewish-genealogy-toolkit-english-russian-empire-ussr) (subscription with updates) or [one-time](https://www.agensi.io/skills/jewish-genealogy-toolkit-one-time-russian-empire-ussr); [Russian edition](https://www.agensi.io/skills/genealogy-toolkit-russian-edition-ussr-jewish-roots) (subscription) or [one-time](https://www.agensi.io/skills/genealogy-toolkit-russian-one-time-ussr-jewish-roots). Here on GitHub the skills stay free and open (CC BY 4.0).
+
+## What's new in 0.5.13
+
+Lessons from the author's research of 5–6 December 2026; examples anonymised. Details are in the Russian chapters.
+
+- **"What helped" for every finding:** a line naming the step that produced it (an index, a cross-reference, full resolution, the act instead of the index row, an OCR mask, a site filter); for a refuted finding, what exposed the error. The lines add up to a reusable list of working techniques. The fact-check stays independent: it gets the crops, not the coordinator's conclusion.
+- **An index row or a screenshot is not a reading:** AI-generated indexes distort names — a row without the image stays a lead until the act is read; a disputed letter in a surname is read at full resolution (FamilySearch DeepZoom top-level tiles, ~40–45 px per letter) and compared with the same letter by the same hand.
+- **False zeros:** revision volumes checked by the skazki's closing totals and "living in another city" groups; "the instrument did not answer" (Pamyat Naroda 401, empty OBD shell, Yad Vashem API server-side place filter, Open List browser challenge); the first 40 of 700 results is not coverage.
+- **Records:** early-1920s ZAGS books (double registration in city sub-departments, wrong sex or name in death acts, per-sub-department index numbers, no parents' birthplace field); southern Bessarabia 1856–1878 in the Romanian civil registry rather than Russian books; the Dorpat register code "sons of honorary citizens or merchants" proves no estate.
+- **Names:** Shlomo and Shalom are different names behind one Russian "Solomon"; where Pavel and Alexander come from; reverse inference from naming after the deceased is a hint only.
+- **Press:** covering a town in NLI — all spellings with prefixes, OCR XML of every hit, a fuzzy surname mask built from a control article; Senate notices — from the lifting of a prohibition back to the original prohibition; Yandex filters by year and publication.
+- **Skills:** "Lessons of 05.12–06.12.2026" in `orchestrating-genealogy-agents`, `archive-researcher`, `open-sources-researcher`, `genealogist-historian`, `genealogy-fact-checker`, `genealogy-supervisor`, `searching-archival-name`, `reading-archive-scans`, `searching-familysearch-films`, `surname-variants-cyrillic-cursive`, `soviet-era-records`, `ukrainian-archives-on-commons`, `searching-nli-jewish-press`, `reading-hebrew-yiddish-sources`, `searching-yandex-archives`, `tracing-revision-records`; a "What helped" line in the finding format.
 
 ## What's new in 0.5.12
 

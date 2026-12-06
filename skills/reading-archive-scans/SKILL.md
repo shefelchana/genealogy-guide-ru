@@ -274,3 +274,7 @@ There are files with **0.04–0.11 MB/page at 1024 px**, and no wider preview ex
 
 The certifying inscription of a file says **how many sheets are bound in it**. If a register lists sheets Nos. 1–36 and the file has "підшито 2 аркуші" [2 sheets bound], then **the sheets themselves are missing**, and the negative result concerns the **availability of the source**, not its content.
 📌 Word it like this: "the household was not found because the city counting district is not digitised", and **not** "there is no such household in the shtetl". This is the same error as taking someone else's itemisation for an inventory.
+
+## Lessons of 05.12–06.12.2026
+- **A screenshot of a viewer is not a reading.** Viewers serve a reduced image: ~15 px per letter, where «н» and «з» with a descending loop look alike. A surname read on a screenshot as «…нбергъ» proved at full resolution to be «…збаркъ» — a different family. For a disputed letter get full resolution (~40–45 px per letter; FamilySearch DeepZoom top-level tiles — `searching-familysearch-films`) and compare it with the same letter written by the same hand on the same spread, in words whose reading is certain. Save both crops side by side.
+- **Revision volumes: coverage by closing totals.** Each skazka ends with a total of souls; the number of entries read must match it. Faded sheets are logged as "not read", not "no".

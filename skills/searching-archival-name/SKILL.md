@@ -97,6 +97,10 @@ Levels: residence in Odessa in 1897 🟡 (census row read on the scan; one perso
 - **Collections worth knowing:** Ukraine voter lists 1906–1930 (full name with patronymic, property qualification, address; the Duma-elector form may have **no age**; a **struck-through line = removed from the list**); Russian Medical Lists 1880–1924, indexed by place.
 - **Machine translation:** «Л. впр.» in the medical lists = «лекарь вольнопрактикующий» (free-practice physician); the site rendered it "military doctor". Read abbreviations from the scan.
 
+## Lessons of 05.12–06.12.2026
+- **The AI-generated index distorts names — read the act before using a row.** Two cases of one day (names changed): the index read «Rosenberg Sura Leibovna», while the act gives the woman another surname; the index gave "father Mordko", while the act says «Mordko Shaevich» — a different man from the family's Mordko. An index row without the image is a lead (📇, ⚪), not a fact; kinship is never built on it.
+- In the finding, quote the act, not the index, and add "What helped: read the act instead of the index row" — or, for a withdrawn lead, what the act showed.
+
 ## Answer format
 
 1. Coverage: what "Record books by place" shows for the place, with the date.

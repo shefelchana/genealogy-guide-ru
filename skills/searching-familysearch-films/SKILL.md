@@ -47,6 +47,10 @@ The document was photographed on microfilm and is on FamilySearch (metrical book
 - **Cross-check siblings:** export all children with a given name and father in the target years and all their presumed sisters (brothers) with the same parents; a match of the parent pair **on both patronymics** is a candidate family. Confirm or reject each candidate on the image (the village in the record).
 - A zero in a partial index means "not in the indexed part"; next — page through the parishes.
 
+## Lessons of 05.12–06.12.2026
+- **Full resolution for a disputed letter.** The viewer screenshot gives ~15 px per letter; the DeepZoom tiles at the top (largest) level give ~40–45 px. Fetch only the tiles that cover the line you need (within the ~100-frames-per-session limit), stitch them, and compare the disputed letter with the same letter by the same hand on the same spread. One surname read from a screenshot as «…нбергъ» was «…збаркъ» at full resolution.
+- In the finding write "What helped: top-level DeepZoom tiles" so the technique can be reused.
+
 ## Pitfalls
 - Index ≠ document: dates in the index may be shifted (Old/New Style), fields mixed up.
 - A registration note instead of a surname: «Рашковскій мещ.» [“Rashkovsky meshch.”] = a meshchanin (townsman) of the shtetl of Rashkov.

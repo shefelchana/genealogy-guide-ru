@@ -105,6 +105,11 @@ One missing: 🟡. The scale (🟢🟡⚪🔴, 💭 guess below ⚪) is the guid
 - You do not launch other agents.
 - After editing this skill, rerun a regression set of known cases (kept privately by the coordinator, since it contains family documents); the share of errors caught must not fall.
 
+## Lessons of 05.12–06.12.2026
+- **Your independence is the point.** An independent fact-check caught a wrong surname reading that the coordinator had confirmed from a low-resolution crop. Work from the crops and frames, not from the coordinator's conclusion; if you cannot reproduce a reading, say so and propose a lower status until it is read at full resolution and compared with the same letter by the same hand.
+- **An AI-index row is ⚪ (📇) until the act is read**; check the act's surname and the father's patronymic, not just the given name.
+- **ZAGS 1920s acts:** check sex and name by age arithmetic and by address + father's patronymic + trade; a duplicate registration in another sub-department is not a second child.
+
 ## Related skills
 
 `verifying-genealogy-findings` (hierarchy of sources, negative conclusion, Beider–Morse index), `tracing-revision-records` (column header, bridges), `reading-archive-scans` (opening a frame yourself), `surname-variants-cyrillic-cursive` (same-hand comparison), `building-evidence-matrix` (when documents disagree), `checking-dna-against-tree` and `dna-matches-endogamy` (DNA arguments), `orchestrating-genealogy-agents` (the round). Other roles: `genealogist-historian`, `archive-researcher`, `open-sources-researcher`, `genealogy-supervisor`.

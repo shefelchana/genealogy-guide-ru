@@ -115,6 +115,9 @@ Captions on Commons are sometimes wrong: a wrong reference, different content, a
 - Forms of the 1920s–1930s often **lack parents and place of birth**; the form changes even within one file; there are two records on a page or one record across two pages. First read the header of the form in this file.
 - Records less than 75 years old are personal confidential data; Commons holds what the archive has opened. Do not spread other people's personal data beyond what the research needs.
 
+## Lessons of 05.12–06.12.2026
+- **Early-1920s city ZAGS books:** a child can appear twice, in two city sub-departments with different dates and addresses; a death act can carry the wrong sex or name (check age at death against the birth date, and address + father's patronymic + trade); index numbers are per sub-department, and an index note «кн N» may not be the storage unit — identify the book by the act numbers on its pages; the 1920–22 forms have no field for the parents' birthplace or registration. More in `soviet-era-records`.
+
 ## Pace and limits
 
 - Commons and Wikisource work without login and without CAPTCHA; the limits are on frequency. At most **two workers on Commons at once** (a third brings 429 on the image host), a pause between requests, and each worker writes in its log the frame where it stopped, so it can continue after a 429 pause instead of starting over.

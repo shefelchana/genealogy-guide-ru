@@ -50,3 +50,7 @@ The Jewish calendar (month + day + year from the creation of the world, in lette
 - Check traditional genealogies against tombstones and chronology, not against retelling.
 
 See also: `searching-nli-jewish-press`, `verifying-genealogy-findings`.
+
+## Lessons of 05.12–06.12.2026
+- **OCR of old Hebrew/Yiddish type confuses letters predictably**: ו/י/ד, נ/ג, ב/כ, ר/ד. In one control article a surname's double vav came out as «יד» and nun as «ג». Build a search mask from such a known error rather than guessing, and check it on a control article before trusting a zero.
+- **Prefixes:** a town name in running text carries ב/מ/ל/ו ("in", "from", "to", "and"); search every spelling with each prefix.

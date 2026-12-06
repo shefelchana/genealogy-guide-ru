@@ -96,6 +96,10 @@ Use it when a disputed form (e.g. -ферь vs -фель, ф vs р, with or with
    - **the same household in different documents/hands appears as A and B** → variants of one surname for this family.
 6. **Record**: crop paths of the disputed word and of each control, "same hand / different hand", the verdict and its level. Keep the crops (below).
 
+## Lessons of 05.12–06.12.2026
+- **«н» vs «з» with a descending loop.** At viewer resolution (~15 px per letter) the two are indistinguishable. A surname read as «…нбергъ» on a screenshot proved at full resolution (~40–45 px per letter) to be «…збаркъ» — a different family, and the kinship built on it fell. Run the same-hand comparison above on a full-resolution image, never on a screenshot; until then the reading is ⚪ [variant?].
+- Also note the vowel and ending shift that came with it (-бергъ / -баркъ): one misread letter can drag the rest of the word toward the expected surname.
+
 ## Keeping the evidence
 - **Never delete surname-column crops.** Keep them under a per-reference folder (e.g. `crops/<reference>/` in the project) and log the reference in the read-sources journal, so a later re-check needs no re-download.
 - Keep a **targets file** with every form of every target surname and the false friends; give it to every agent and read each source once for all targets.

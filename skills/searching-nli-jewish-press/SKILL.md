@@ -31,6 +31,12 @@ description: >-
 - Work by **navigating one page at a time** with pauses of at least 5 s; do not go through newspaper numbers with a script in a row.
 - **Test a bulk pass on a known positive example**: if the site answers with an error (403), "zero finds" means nothing.
 
+## Lessons of 05.12–06.12.2026
+- **Covering a town:** search every Hebrew/Yiddish spelling of the town with the prefixes ב/מ/ל/ו (one town gave 28 forms); then fetch the OCR XML (`&f=XML`) of **every** hit in that result set — one at a time, with pauses — and scan it locally for the surname.
+- **A fuzzy surname mask from a control article.** Take an article where the surname is known to appear and see how OCR broke it: in one control article the surname's double vav came out as «יד» and nun as «ג», so the mask allows ו/י/ד, נ/ג, ב/כ, ר/ד. The control article proves the scanner catches the target.
+- **Caveat:** articles where OCR missed the town name are outside the set — write that limit into the coverage log.
+- In the finding: "What helped: town-spelling sweep + OCR XML + fuzzy mask".
+
 ## Recording a find
 Publication, date, issue number, section, page/column, link; verbatim (in the original script) + translation; image crop.
 

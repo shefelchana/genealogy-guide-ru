@@ -94,6 +94,14 @@ Without this section a third of searches end in a false "not found".
 
 A match "by the table of pairs" is a hypothesis, not identity. Confirm with a second feature: year and place of birth, names of relatives, address.
 
+## Lessons of 05.12–06.12.2026
+**ZAGS books of the early 1920s:**
+- **The same child can be registered twice**, in different city sub-departments (подотделы), with different dates and addresses. Two acts are not two children until checked.
+- **A death act can record the wrong sex or name**: a girl's name written as a similar boy's name, with sex «мужской» ["male"]. Check by age arithmetic (age at death ↔ birth date) and by matching address + father's patronymic + trade across acts.
+- **Index numbers belong to a sub-department**, and an index note «кн N» ["book N"] may not equal the storage unit. Identify the book by the act numbers on its pages.
+- **1920–22 forms have no field for the parents' birthplace or registration** — a property of the form, not a gap in the record.
+- **Naming after the deceased cannot be inferred back** from such a record: "the child is named X, so X had died" collapses when the act itself has the wrong name or sex.
+
 ## Pace, access and limits
 
 - **A captcha, logging into an account, payment, letters and requests to archives are done only by a human.** At the first "I am not a robot" check, stop and ask the person to pass it in a regular browser window.
