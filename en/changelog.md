@@ -3,8 +3,13 @@
 > Every change to the guide by date, newest first, taken from the repository's commit history. The page is rebuilt automatically with the site. A summary by version is in "What's new" on the [main page](README.md). Commit messages are in the language of the change (Russian or English).
 
 
+## 6 December 2026
+
+- 0.5.13: уроки 05.12–06.12 — «Что помогло» у каждой находки, ИИ-индекс и акт, полное разрешение для спорной буквы, ЗАГС начала 1920-х, Шломо ≠ Шалом, NLI: охват города и нечёткая маска, Яндекс: выдача до конца и «Сенатские объявления», Южная Бессарабия 1856–1878, итоги сказок, «прибор не ответил», независимый фактчек ([2df8413](https://github.com/shefelchana/genealogy-guide-ru/commit/2df8413))
+
 ## 5 December 2026
 
+- Обновления: запись о версии 0.5.12; статические страницы и sitemap пересобраны ([638e149](https://github.com/shefelchana/genealogy-guide-ru/commit/638e149))
 - 0.5.12: уроки 25.11–05.12 — один браузерный агент за раз, ссылки вместо ботов, FamilySearch ≤100 кадров, превью Commons, ЕАИС без VPN, коннекторы MCP, ложные друзья фамилии, приписка ≠ жительство, возраст кандидата, ДНК; каталог: Янка, Źródła Cyfrowe, Наши предки, TreeLab ([c2d8d9b](https://github.com/shefelchana/genealogy-guide-ru/commit/c2d8d9b))
 
 ## 24 November 2026
