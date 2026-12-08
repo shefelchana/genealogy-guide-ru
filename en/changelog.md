@@ -3,8 +3,13 @@
 > Every change to the guide by date, newest first, taken from the repository's commit history. The page is rebuilt automatically with the site. A summary by version is in "What's new" on the [main page](README.md). Commit messages are in the language of the change (Russian or English).
 
 
+## 8 December 2026
+
+- 0.5.14: таблица сравнения двойников, три признака тождества, писарь и сверщик онлайн-дерева, свод методологии еврейской генеалогии ([a4b0c5b](https://github.com/shefelchana/genealogy-guide-ru/commit/a4b0c5b))
+
 ## 6 December 2026
 
+- Обновления: запись о версии 0.5.13; статические страницы и sitemap пересобраны ([31e3f2b](https://github.com/shefelchana/genealogy-guide-ru/commit/31e3f2b))
 - 0.5.13: уроки 05.12–06.12 — «Что помогло» у каждой находки, ИИ-индекс и акт, полное разрешение для спорной буквы, ЗАГС начала 1920-х, Шломо ≠ Шалом, NLI: охват города и нечёткая маска, Яндекс: выдача до конца и «Сенатские объявления», Южная Бессарабия 1856–1878, итоги сказок, «прибор не ответил», независимый фактчек ([2df8413](https://github.com/shefelchana/genealogy-guide-ru/commit/2df8413))
 
 ## 5 December 2026
