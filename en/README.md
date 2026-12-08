@@ -140,7 +140,7 @@ The five rules that save months are in the [Quick start](guide/0-start/01-quick-
 
 ## Skills for Claude — how to install
 
-The [skills/](../skills/README.md) folder contains 48 skills: from the first conversation ("I want to find my ancestors") to reading scans, revisions, pogrom databases, cemeteries, DNA, writing the family history and a research showcase. Claude loads the right skill itself when the task fits. Details — [Skills for Claude](guide/1-ai-search/06-skills.md).
+The [skills/](../skills/README.md) folder contains 49 skills: from the first conversation ("I want to find my ancestors") to reading scans, revisions, pogrom databases, cemeteries, DNA, writing the family history and a research showcase. Claude loads the right skill itself when the task fits. Details — [Skills for Claude](guide/1-ai-search/06-skills.md).
 
 All skills are written in English; each description also lists Russian trigger phrases, so the skills work with requests in either language.
 
@@ -157,6 +157,13 @@ All skills are written in English; each description also lists Russian trigger p
 More details and limitations — [skills/README.md](../skills/README.md).
 
 **Via Agensi.** The skill pack is also on the Agensi marketplace (new skills reach it with a delay); an agent connected to Agensi loads the right skill by itself, with no files to install: [English edition](https://www.agensi.io/skills/jewish-genealogy-toolkit-english-russian-empire-ussr) (subscription with updates) or [one-time](https://www.agensi.io/skills/jewish-genealogy-toolkit-one-time-russian-empire-ussr); [Russian edition](https://www.agensi.io/skills/genealogy-toolkit-russian-edition-ussr-jewish-roots) (subscription) or [one-time](https://www.agensi.io/skills/genealogy-toolkit-russian-one-time-ussr-jewish-roots). Here on GitHub the skills stay free and open (CC BY 4.0).
+
+## What's new in 0.5.15
+
+Two decisions from the skills review of 8 December 2026; examples anonymised.
+
+- **New skill [`bessarabian-jewish-records`](../skills/bessarabian-jewish-records/SKILL.md):** Bessarabia under three regimes — Russia 1812–1918 (the south — Izmail, Kiliya, Reni, Bolgrad, Cahul — under Moldavia/Romania in 1856–1878), Romania 1918–1940, the USSR. Where the records are: the National Archive of Moldova (revisions f. 134, metrical books f. 211, draft lists f. 403, merchant and townsmen lists, the 1875 census of Podolian Jews registered in Bessarabia), the archive's digital databases, Romanian archives and the «Descoperă» search, FamilySearch films (DeepZoom tiles, at most 100 frames at a time, one agent per film), Bessarabia SIG databases (revisions with the «former number» column, Kishinev vital records, the Weiner database — check its town list first). How to read: the early rabbinic books of 1842–1843 and 1851, bilingual entries — two dates as a reading check, Romanian acts and Romania's Julian calendar until 1919. Traps: no Russian records were expected in the south in 1856–1878, registration ≠ residence, a marriage entry after a child's birth has three explanations, lookalike women of one name and the comparison table, one informant — one testimony.
+- **A coordinator's checklist** in [`orchestrating-genealogy-agents`](../skills/orchestrating-genealogy-agents/SKILL.md): what to check at the start of a round, before a task, when a report arrives and when closing a direction — short in the skill, the reasons and real cases in `references/coordinator-checklist.md`.
 
 ## What's new in 0.5.14
 

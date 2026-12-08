@@ -23,7 +23,7 @@ What this section covers: search databases with abstracts of documents (indexes)
 
 ### JewishGen: reference sections
 - **Ukraine Research Division** (jewishgen.org/ukraine): shtetl pages by guberniya, maps of about 1910, the Ukraine Given Names database, document translation projects; "Tips To Begin Your Research" — 10 steps for beginners [checked]. Free.
-- **Bessarabia SIG** (jewishgen.org/bessarabia): its own database (Bessarabian revision lists, over 300 thousand records), a cemetery project, the database of the M. Weiner collection, a mailing list [checked]. Free.
+- **Bessarabia SIG** (jewishgen.org/bessarabia): its own database (Bessarabian revision lists, over 300 thousand records), a cemetery project, the database of the M. Weiner collection, a mailing list [checked]. Free. Skill for AI: [bessarabian-jewish-records](../../skills/bessarabian-jewish-records/SKILL.md).
 - **Tashkent: Jewish evacuees** (jewishgen.org/databases/holocaust/0136_uzbek.html): 151,966 cards of 1941–1942, with patronymic and a scan of the card [checked]. See [War, repression, siege](../guide/2-reference/12-war-repression-siege.md).
 - **JCA Passenger Lists** — see [usa-and-emigration.md](usa-and-emigration.md).
 

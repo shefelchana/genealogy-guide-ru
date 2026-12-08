@@ -119,6 +119,7 @@ If you are Claude with the skills installed ([skills/](../skills/README.md)), th
 | revisions 1795–1858 | [`tracing-revision-records`](../skills/tracing-revision-records/SKILL.md) | [Records of the Empire and the USSR](guide/2-reference/01-records-empire-ussr.md) |
 | surname spelling variants, excluding by spelling | [`surname-variants-cyrillic-cursive`](../skills/surname-variants-cyrillic-cursive/SKILL.md) | [Names, surnames, spellings](guide/2-reference/03-names-spellings.md) |
 | Galician records 1784–1939, mother's surname | [`reading-galician-jewish-records`](../skills/reading-galician-jewish-records/SKILL.md) | [Jewish genealogy](guide/2-reference/02-jewish-genealogy.md) |
+| Bessarabia: National Archive of Moldova, the Romanian period, the south 1856–1878, the «former number» | [`bessarabian-jewish-records`](../skills/bessarabian-jewish-records/SKILL.md) | [Jewish genealogy](guide/2-reference/02-jewish-genealogy.md), section 5 |
 | indexes before page-by-page reading | [`using-community-surname-indexes`](../skills/using-community-surname-indexes/SKILL.md) | [Community surname indexes](guide/2-reference/08-surname-indexes.md) |
 | reconstruct a family, sort out namesakes | [`reconstructing-family-clusters`](../skills/reconstructing-family-clusters/SKILL.md) | [Reconstructing the whole family](guide/2-reference/09-whole-family.md) |
 | Ukrainian archives on Commons | [`ukrainian-archives-on-commons`](../skills/ukrainian-archives-on-commons/SKILL.md) | [Archives by country](guide/2-reference/07-archives-by-country.md) |

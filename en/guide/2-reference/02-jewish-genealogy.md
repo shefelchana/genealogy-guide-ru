@@ -52,6 +52,8 @@ The same shtetl could belong to different states in different years. Then look f
 
 A real example. A man was born in a town of southern Bessarabia in the late 1860s. There is no Russian metrical book and there cannot be: the town was then Romanian. There are no Romanian records of that town for 1865–1878 on FamilySearch; the collection "Romania, Civil Registration 1865–1903" is very small. The published guide to the local archive (1966) confirms: there are no materials for 1856–1878. The absence of a record here is a property of the source, not a failure of the search.
 
+Where Bessarabian records lie under all three regimes (the National Archive of Moldova, Romanian archives, FamilySearch, Bessarabia SIG databases), which list types exist and how not to take registration for residence — the skill [`bessarabian-jewish-records`](../../../skills/bessarabian-jewish-records/SKILL.md) (examples invented).
+
 ## 6. The Jewish press
 
 Newspapers in Hebrew and Yiddish of the 19th and early 20th centuries are one of the most underrated sources. The largest collection is the **Historical Jewish Press** of the National Library of Israel (NLI): Ha-Tsfira, Ha-Melitz, Ha-Maggid, Yidishes Folksblat, Forverts and others, with search in the recognised text.

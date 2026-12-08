@@ -1,6 +1,6 @@
 ---
 name: orchestrating-genealogy-agents
-description: "Coordinates several AI agents in a family-history search: assigns roles (coordinator, reader, mechanic, web researcher), runs one iteration at a time, splits work by source and site (one site, one executor), writes a verifiable brief from a template, accepts results only after checking each find against the scan, control record, coverage log and site error codes, and handles failures (captcha, 403/429, silent agents). Use whenever work is delegated to agents, e.g. \"run the agents\", \"the agent returned a report\", \"check what the agent brought\". Not for solo searching or project files (use organizing-genealogy-research), not for choosing the next route (use search-logic-navigator), not for logging running agents at session end or checking them after a break (use research-session-handoff). Also triggers on Russian requests: «запусти агентов», «распараллель чтение», «поставь задачу агенту», «агент вернул отчёт», «проверь, что принёс агент»."
+description: "Coordinates several AI agents in a family-history search: assigns roles (coordinator, reader, mechanic, web researcher), runs one iteration at a time, splits work by source and site (one site, one executor), writes a verifiable brief from a template, accepts results only after checking each find against the scan, control record, coverage log and site error codes, and handles failures (captcha, 403/429, silent agents); a four-point coordinator's checklist. Use whenever work is delegated to agents, e.g. \"run the agents\", \"the agent returned a report\", \"check what the agent brought\". Not for solo searching or project files (use organizing-genealogy-research), not for choosing the next route (use search-logic-navigator), not for logging running agents at session end or checking them after a break (use research-session-handoff). Also triggers on Russian requests: «запусти агентов», «распараллель чтение», «поставь задачу агенту», «агент вернул отчёт», «проверь, что принёс агент»."
 ---
 
 # Working with several AI agents in a genealogy search
@@ -125,6 +125,18 @@ The agent works on the human's computer. What it may do is determined by its set
 - **No personal data of the human in network requests** (User-Agent, headers, addresses, request bodies). One rule for every script: **an honest tool User-Agent** that names the tool and purpose (e.g. `GenealogyGuideTool/1.0 (personal family research)`), with no personal data, and **never a browser string**. If a site refuses tool User-Agents, record the refusal as the site's choice; do not switch to a browser string.
 
 Before launch, check that the agent type has the tools for the task. When accepting a report, check "did not bypass" and "did not touch" against the actual calls in the transcript. Report any violation that touches the human's computer, accounts or data to them at once; if a password or code could have been on the clipboard, advise changing it.
+
+## Coordinator's checklist
+
+A short list to run through at four moments; the reasons and real cases behind each line are in `references/coordinator-checklist.md`.
+
+**Start of a round or session.** Read the stop-point file first; check the agent list and report files before saying "running". One active goal — a question with an answer criterion; the rest goes to the question queue. Five negative sources with coverage in a row on one question → "paused, waiting for the archive". Free lines of the lock table held by finished or dead agents. A run over 30 minutes → ask for keep-awake.
+
+**Before a task.** Search your own files for the topic and the already-read list; paste the result verbatim with "already done in §§ …: do not repeat". Attach the target surnames and the who-is-who lines; a control record; spelling variants listed, none excluded. Two or more candidates for one place → the comparison table. Agent type and model by task; the type has the tools the task needs. At most 2 agents in the human's browser, one per site, one per FamilySearch film; mark the lock table. A limit from the one table; an interim block every 30 minutes; the line "do not launch agents yourself — if the volume is too large, return a plan and stop".
+
+**When a report arrives.** Open the crop of every find at native resolution. A zero only with a coverage log; a quick zero from a cheap model, or one ending in "contact the archive" — spot-check. The find goes into the findings log at once as "prelim.", with "What helped" and "Where else to look"; the scribe carries it through the other files; a change of kinship or identity → a separate fact-check. "Not ours" → "no link found". Before "proven" — three identity signs. Free the agent's line in the lock table.
+
+**Closing a direction.** A record "closed, because…"; two layers — the fact with the archival reference and a ready paragraph for relatives; the online tree gets 🟢 as facts, 🟡 only as a marked version, and changes only after the human's yes; rewrite the stop-point file.
 
 ## A team of seven roles and the round
 
