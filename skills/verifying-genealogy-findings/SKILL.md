@@ -57,6 +57,15 @@ Three more checks before saying "there is no book" or "there is no record":
 · **A database that keeps growing answers only for the date of the search.** The JewishGen Ukraine Research Division posts new records every month, and Genealogy Indexer adds collections. Record a negative result from such a database with the date (month) of the search and repeat it after uploads for the place you need.
 · **The 1897 census survives by name almost nowhere**: the local copies were supposed to be destroyed, and only isolated uezds (districts) survived; for Bessarabia there are no name sheets in the National Archives of Moldova (paper by A. Chastina, IAJGS 2012). Absence from the 1897 census means almost nothing.
 
+### Zeros built into the record system (08.12.2026)
+- **"No document was expected" is a status, not a gap.** Jewish metrical books were mandated in 1835 and in practice began in the early 1840s (earliest surviving Bessarabian rabbinic books: 1842–43). For a person born earlier, no birth entry is expected — look in revisions, later acts that state an age, and (1848–1881) a rabbi's certificate of the time of birth issued on the word of three respected community members.
+- **Certificates of non-registration existed.** A rabbi could certify that a birth "is not entered in the metrical books" — a missing entry was common, not suspicious.
+- **Name the list type before "not in the revision":** revision / additional / alphabetical / special (e.g. men-only lists made for the draft) / common; some lists are men only or heads of households only.
+- **A zero counts only for the community of registration (приписка).** A revision lists people where they are registered; a draft list of the 1870s lists men living in a town but registered elsewhere. Write which of the two was searched.
+- **Three searches, not one:** phonetic (Beider–Morse: fewer false hits, may miss; Daitch–Mokotoff: broader), fuzzy string comparison, and given-name synonyms (sacred name ↔ vernacular, see `surname-variants-cyrillic-cursive` § 9). The coverage line names which of the three were run.
+- **"Left" (выбыл) ≠ died:** it covers death, flight, change of estate, baptism, recruitment or cantonist service. Before 1859 communities handed over the unmarried, unskilled, poor and minors first — a boy who vanishes from a revision is a recruitment lead.
+- **Legend "the surname was changed to escape the army":** test it against the law (1827–1892: a 300-rouble fine on the family, a reward for capture; from 1886 no transfer between draft districts). A renamed man did not become invisible; look for a boy of the same age entered in a neighbouring household of the same revision.
+
 ## Spellings of surnames
 
 · **Yiddish → Russian**: the Latin `s` serves samekh, sin and sov (Ashkenazi pronunciation of tav) and is part of `sh` and `ts`. Фейгель / Фейгаль / Файгель / Фейгелль / Фейгейль [Feigel / Feigal / Faigel / Feigell / Feigeil] — a regular family of forms, not variants.
@@ -116,6 +125,13 @@ The report must be **verifiable, not plausible**:
 
 ⚠️ **Check not only the result but the source.** There was a case where an agent cited an "already deciphered record" that did not exist — and the content turned out to be correct. The footnote was invented, the fact genuine. Mark such places "unverified" rather than deleting them, and re-check against the original.
 
+## Identity: three signs; a comparison table for lookalikes (06–08.12.2026)
+- **Three identity signs, from different documents:** (1) given name + patronymic; (2) birth year agreeing in at least two documents (±2–3 years); (3) place + estate (community of registration and social estate). The surname is extra; an index line is not a sign. All three → 🟢 is possible; two of three → at most 🟡; index only → ⚪ (at most 🟡 with independent support).
+- An age recomputed from the previous revision (the "per the last revision" column, 10/15/20 years back) is one measurement, not two or three.
+- **Two or more candidates for one place → a comparison table, not "the best candidate" in prose.** Columns: candidate · name + patronymic (verbatim, document) · birth year — from how many documents · place + estate · family (parents, spouse, children) · children's and grandchildren's names (naming customs) · image or index only · what sets this one apart · what would rule out / confirm · status. Every record with initials or a patronymic only gets its own row against each candidate.
+- **"The only one left"** is written only with coverage: "the only one among the indexed / among the households read".
+- Briefing an agent on such a question: attach the whole table and the ruled-out lookalikes, and ask for the table filled in — not for "the best candidate".
+
 ## 🔑 Checking a surname reading against the Morse–Beider index
 
 `https://stevemorse.org/phonetics/beider.php` — the official index to Alexander Beider's dictionaries, five books: **djsre** (Russian Empire, 2008) · **djsg** (Galicia, 2004) · **djskp** (Kingdom of Poland, 1996) · **djsp** (Prague) · **dgjs** (German, Menk 2005).
@@ -137,3 +153,8 @@ Verified: «Штейнтманъ» and «Кравнецъ» [Steintman, Kravnets
 - **Age plausibility of a candidate parent.** Compute the candidate's age at the child's birth from every dated source and record the range. A candidate who would be ~16 is weakened (⚪/🟡 with a note), not excluded; exclude only on the impossible or on several independent sources that agree. A marriage-index entry dated after the child's birth cannot be the parents' first marriage without an explanation (second marriage, late civil registration, index error) — record which explanation was checked.
 - **Two partial records + one coincidence ≠ identity.** A namesake with the same given name and patronymic in city A (1912–1916) and a person in city B (1926–1931), linked by one address detail: 🟡 "probably the same", with the list of what would prove it (age or birth year in both, occupation, relatives, a document naming both places). Do not merge tree branches until then.
 - **A zero is valid only for the jurisdiction of registration.** Before ~1850 a Jewish family could be registered in another kahal; a full negative pass for the place of residence says nothing about registration elsewhere. Look for transfer records between kahals first.
+
+## Lessons of 08.12.2026
+- **Proof model for a reconstructed line:** all available sources used, a plausible sequence, nothing contradicting. A rare set of given names repeating over generations is a hint (at most 🟡), not one of the three identity signs; DNA supports a document chain, it does not replace it.
+- **A deserted husband could have a second family elsewhere** (agunah notices say so outright). The same name and patronymic in two towns may be two men or one man with two households — never merge without a third sign.
+- **Tombstone symbols are an independent lineage marker:** hands of a kohen, a Levite's jug. They can separate namesakes, but count as a supporting sign, not as one of the three.

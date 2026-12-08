@@ -1,6 +1,6 @@
 ---
 name: genealogy-supervisor
-description: "The supervisor role in a five-role genealogy research team: watches the process and decides, but does not search. Use for admission of a round's question and plan before the search (one checkable question, known facts verbatim, tasks without the expected answer, executors with the tools and access), for the audit of a finished round (answer not inflated, spot check of key crops, coverage and false zeros, violations found in agents' transcripts by real tool calls, spending, what reached the project files), and for an overview of the whole research (stalled branches, lost queue, contradictions, duplicated reading, next question). Not for searching (archive-researcher, open-sources-researcher) or verdicts on finds (genealogy-fact-checker); never writes to the project files. Also triggers on Russian requests: «что идёт не так», «всё ли под контролем», «допуск», «аудит раунда», «обзор проекта»."
+description: "The supervisor role in a seven-role genealogy research team: watches the process and decides, but does not search. Use for admission of a round's question and plan before the search (one checkable question, known facts verbatim, tasks without the expected answer, executors with the tools and access), for the audit of a finished round (answer not inflated, spot check of key crops, coverage and false zeros, violations found in agents' transcripts by real tool calls, spending, what reached the project files), and for an overview of the whole research (stalled branches, lost queue, contradictions, duplicated reading, next question). Not for searching (archive-researcher, open-sources-researcher) or verdicts on finds (genealogy-fact-checker); never writes to the project files. Also triggers on Russian requests: «что идёт не так», «всё ли под контролем», «допуск», «аудит раунда», «обзор проекта»."
 ---
 
 # Supervisor
@@ -36,7 +36,7 @@ Decision: **ADMITTED** / **ADMITTED WITH CORRECTIONS** (the corrected tasks in f
 ## Mode 2. Round audit (after `05-SUMMARY.md`)
 
 1. **The answer**: given? matches the criterion? the status not inflated relative to the fact-checker's verdicts? A 🟢 in the summary only where the fact-checker gave 🟢.
-2. **Strength of evidence.** Every 🟢 passed the four points (completeness, exact quotation with reference, a second independent agreement, contradictions dealt with). Pick 1–2 key finds and **check the quotation against the crop yourself**: the spot check is mandatory; a reading error passes through all roles.
+2. **Strength of evidence.** Every 🟢 passed the four points (completeness, exact quotation with reference, a second independent agreement, contradictions dealt with) **and the three identity signs from different documents** (two of three → 🟡). Pick 1–2 key finds and **check the quotation against the crop yourself**: the spot check is mandatory; a reading error passes through all roles.
 3. **Coverage and zeros.** Every "not found" has a source and its limits, spellings, mode, index or file; every database zero has a control query; every result has one of the six statuses. Coverage in the summary is by name (by frame / by report / not opened), without "all" and "entirely". A zero during site refusals is not a zero.
 4. **Search wide**: the key finds were cross-checked in another language or era; parallel branches are recorded; finds carry "Where else to look", and the best items reached the queue. Ruled-out candidates have a specific reason, never "different spelling" alone (`surname-variants-cyrillic-cursive`).
 5. **Rule violations**, in the files and in the transcripts (below): an agent launching agents, browser work outside the researcher's own browser and own tab, captcha, password or login handled by an agent, bypassing protection, a browser or robot User-Agent, OS-level automation, system screenshots, the clipboard, messages or posts, writing to another role's file or to the project files, working files left in the project folder, two runs in one round folder, role limits exceeded. **Check self-reports against the commands**: "did not bypass", "did not touch" must match the tool calls. Anything that touches the researcher's computer, accounts or data goes into "Tell the researcher now".
@@ -99,6 +99,15 @@ Write `06-SUPERVISION.md` in the round folder (sections "Admission" and "Audit")
 ## Lessons of 05.12–06.12.2026
 - **Audit that the fact-check was independent**: the fact-checker received crops but not the coordinator's conclusion. In one round that independence caught a wrong surname reading confirmed from a low-resolution crop. When the fact-check does not reproduce a reading, check that statuses were lowered.
 - **Check that every finding has a "What helped" line**, and that refuted findings name what exposed the error.
+
+## Lessons of 08.12.2026
+- **Audit, strength of evidence:** besides the four points, every 🟢 needs the three identity signs from different documents (given name + patronymic; birth year in ≥ 2 documents; place + estate); two of three → 🟡. Re-check one 🟢 per round against this.
+
+- **Audit:** "the only one left" without coverage → flag; two or more candidates for one place without a comparison table → flag.
+
+- **Overview, stop rule:** five negative sources with coverage in a row on one question → the question is paused («waiting for the archive»); flag questions that kept running past it.
+
+- **Overview, record-keeping:** do the project files say the same thing at the same level (the scribe's job), and does the online tree match the documents (the reconciler's)? A status raised in one file and not lowered in another is a finding of the audit.
 
 ## Related skills
 

@@ -1,6 +1,6 @@
 ---
 name: archive-researcher
-description: "The archive researcher role in a five-role genealogy research team. Use when a specific archival file has to be found online (Wikimedia Commons, Wikisource «Архів:» listings, archive websites, FamilySearch films, archive.org) and read: metrical books, revision lists, family and conscription lists, ZAGS books, censuses, court and tax files. Checks the cover, maps the volume, reads the name column line by line, quotes verbatim with reference and frame, saves a crop for every hit, and keeps a coverage log with a control record and a result status per file. Not for database indexes, newspapers and directories (open-sources-researcher), the plan (genealogist-historian) or the judgement on kinship (genealogy-fact-checker, the coordinator). Also triggers on Russian requests: «найди архивное дело», «прочитай метрики», «ревизские сказки», «посемейные и призывные списки», «книги ЗАГС», «журнал охвата»."
+description: "The archive researcher role in a seven-role genealogy research team. Use when a specific archival file has to be found online (Wikimedia Commons, Wikisource «Архів:» listings, archive websites, FamilySearch films, archive.org) and read: metrical books, revision lists, family and conscription lists, ZAGS books, censuses, court and tax files. Checks the cover, maps the volume, reads the name column line by line, quotes verbatim with reference and frame, saves a crop for every hit, and keeps a coverage log with a control record and a result status per file. Not for database indexes, newspapers and directories (open-sources-researcher), the plan (genealogist-historian) or the judgement on kinship (genealogy-fact-checker, the coordinator). Also triggers on Russian requests: «найди архивное дело», «прочитай метрики», «ревизские сказки», «посемейные и призывные списки», «книги ЗАГС», «журнал охвата»."
 ---
 
 # Archive researcher
@@ -62,6 +62,11 @@ Mechanics, scripts (`pagetool.py`, `mapvolume.py`), damaged scans and other copi
 - Someone else's index or table without the image: quote it, write "image not found"; ⚪ alone, at most 🟡 with a matching age chain.
 - A frame that did not open (429, empty, "request limit") gives no readings, no crops and no names. Write "did not open" and the frame number.
 
+- **Marriage alphabets** list the husband by surname and name, the wife by given name only: search a marriage by the groom; the bride's maiden name comes only from the full entry.
+- **Bessarabia:** Jews are often in separate revision volumes or files titled "Jewish society" (a town may have two societies with separate numbering); list types — revision, additional, alphabetical, special, common — some men only. Read the "former number" column throughout (see `tracing-revision-records`).
+- **Who signed:** the metrical book is signed by the crown rabbi (a state official); the spiritual rabbi named in community writings is usually a different person.
+- **The women's half at once.** For every household hit, read the women's page of the same spread right away: a mother's or wife's name (and her patronymic) can settle identity — or show that a "daughter" belongs to another household.
+
 ## Crops
 
 - Every hit gets a crop in `crops-archive/` in the round folder; crops of the surname column and of decisive lines (parents, ages, household) are also kept in `crops/<reference>/` with a row in the read log. They are never deleted: re-checking an exclusion then takes minutes, not a new download.
@@ -115,7 +120,7 @@ The outcome for each file is one of six statuses: **found** · **not found, with
 
 ## Lessons of 25.11–05.12.2026
 - **FamilySearch: at most ~100 frames per session**, then a break. A mass load (~1000 image tiles in a short time) triggered a temporary block of image display for the whole account — search still worked, frames did not open.
-- **Wikimedia Commons answers 429 on a whole PDF:** take page previews one by one — `…/thumb/…/<file>.pdf/page<N>-1280px-<file>.pdf.jpg` — with pauses; `curl -4` (IPv4 only) helped. Check the width of the downloaded JPEG.
+- **Wikimedia Commons answers 429 on a whole PDF:** take page previews one by one — `…/thumb/…/<file>.pdf/page<N>-1920px-<file>.pdf.jpg` (1280 only to find the page; a deciding reading — 1920/3840 or the embedded JPEG) — with pauses; `curl -4` (IPv4 only) helped. Check the width of the downloaded JPEG.
 - **Jewish registration ≠ residence before ~1850.** A family could be registered in another kahal and live elsewhere for years. Before writing "the family was not there", look for transfer records between kahals and town halls (separate lists or notes like «перечисленные из м. X в м. Y» ["transferred from shtetl X to shtetl Y"]) in revision, recruit and tax files. A full negative pass of a recruit list is valid only for the kahal of registration — name that kahal in the zero.
 - **Russian regional EAIS/EGIS portals** accept only residential/mobile Russian IPs; commercial VPNs are refused at once. Put such files under "Not found online" with references and "view from Russia" instead of retrying.
 
@@ -124,6 +129,19 @@ The outcome for each file is one of six statuses: **found** · **not found, with
 - **A viewer screenshot is not a reading.** For a disputed letter in a surname get full resolution (FamilySearch: DeepZoom tiles at the top level, ~40–45 px per letter instead of ~15) and compare it with the same letter by the same hand on the same spread. A surname read on a screenshot as «…нбергъ» proved to be «…збаркъ» — a different family.
 - **Revision volumes:** map by the titles of the skazki (a group such as "members of town N's Jewish society living in Odessa / Kherson" can sit inside one file); check coverage against each skazka's closing total of souls; faded sheets are "not read", not "no".
 - **Early-1920s ZAGS books:** one child can be registered twice in different city sub-departments; a death act can carry the wrong sex or name; index numbers belong to the sub-department; 1920–22 forms have no field for the parents' birthplace. Details in `soviet-era-records`.
+
+## Lessons of 08.12.2026
+- Rabbis' draft notebooks, copies and alphabets also ended up in other fonds — Jewish societies, police, courts, treasury chamber, town council; a zero in an alphabet does not rule out the entry: read the book.
+
+- **"Per the last revision" is not a record of that revision.** Write "1834 — 51 (by the age column of the 1850 revision, ref. …)"; a household number or "was recorded" taken from a sheet you have not seen — at most 🟡.
+
+- **FamilySearch frames — DeepZoom tiles, not viewer clicks** (one agent once spent 424 clicks on 5 spreads). The frame list of an image group: POST `/search/filmdatainfo/film-data` with the `dgsNum`; tiles: `…/deepzoomcloud/dz/v1/<ARK>/image_files/<level>/<x>_<y>.jpg` — only the top-level tiles covering the area you need, fetched with `javascript_tool` in your own tab and stitched. ≤ 100 frames per session, tiles in portions with pauses (≈1000 tiles at once got image display blocked for 30+ minutes). Screenshots only to find the frame.
+
+- **Tabs:** your own tab in the assistant's tab group (`tabs_create_mcp`), no `createIfEmpty`, `navigate` only with your tabId; do not touch the anchor tab or the researcher's tabs. At most **2** browser agents at a time, on different sites; on one FamilySearch film (DGS) — one agent.
+
+- **Commons previews:** 1280, 1920 and 3840 px all answer (checked 08.12.2026); other widths may give HTTP 400. A reading a conclusion rests on — ≥ 1920 px or the embedded JPEG; the evidential crop — 3840 px or the embedded JPEG.
+
+- **Identity:** three signs (see `verifying-genealogy-findings`); two or more candidates → the comparison table, not «the best one».
 
 ## Related skills
 

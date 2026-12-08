@@ -10,8 +10,11 @@ description: >-
 |---|---|---|
 | I–IV | 1719–1782 | mainly the Orthodox and peasant population; I and II men only, from III (1761–1767) women too; few Jews, since most communities entered the empire with the partitions of Poland (1772–1795) |
 | V | **1795** | the first after the partitions of the Polish–Lithuanian Commonwealth; for the Jews of the Right-Bank Ukraine **the earliest**; surnames often ABSENT; may be bilingual, Russian-Polish; women were as a rule recorded, but the completeness of Jewish lists varies |
+| (supplementary) | 1800 | for kahals omitted in 1795 it is in effect the first list |
+| (census) | 1806–1808 | Jewish surnames recorded; notes on where a family came from |
 | VI | 1811 | **men only**: there are no wives or daughters at all, so their absence means nothing; a task that says "in 1811 X, wife Y" is an error — wives come from metrical records or the next revision |
 | VII | **1816** | men and women again; for many Jewish communities the first where the family is recorded whole; almost everyone has surnames |
+| (supplementary) | 1818 | often a fresh enumeration rather than a supplement; from 1816 women carry an age but no patronymic |
 | VIII | 1834 | complete |
 | IX | **1850** | complete |
 | X | **1858** | the last; the family lists (*posemeinye spiski*) of the 1870s refer back to it |
@@ -63,9 +66,13 @@ Surnames for the Jews of the empire were introduced by the law of **1804** and f
 🔑 **A coincidence of sets of names** (not one name, but several names across two or three generations) in two revisions or censuses is a strong sign of one family; it is used to stitch torn branches together.
 ⚠️ **A father's double name gives the children different patronymics**: some children are recorded by one half of the name, others by the other. A name was also changed during life (illness, misfortunes, a daughter marrying a namesake of the father: Mordko became Borukh), and children who were "Mordkovich" become "Borukhovich" in the next document. A different patronymic among the children of one father **does not refute** the kinship: what decides is the family number, age, the surroundings and the registration (*pripiska*).
 
+**A name of someone who died young** was avoided; if it was given, another name was put in front of it (a protective first name). So one half of a double name may be a protective prefix, not a second deceased ancestor.
+
 ## Estate is not lineage
 
 Merchant and meshchanin (townsman) are conditions, not origin: the guild certificate was bought annually, and one family is meshchane in 1850 and merchants in 1875. In inventories the files are more often titled «ревізькі казки **купців і міщан**» [revision lists of merchants and townsmen] together. The merchant part of a volume can be tiny, one or two families, and then a reference to "merchants No. NN" points to a different revision, not this one.
+
+⚠️ Sources disagree on merchants: one Ukrainian archival guide says merchants, honorary citizens, clergy and officials were usually not entered in revisions; files titled "revision skazki of merchants and townsmen" show that merchants often were, in a small separate section. Honorary citizens, clergy and officials — expect them outside the revision. For a merchant, search the merchant section of the volume and the separate merchant lists (in Bessarabia 1840s–50s, with family members and ages); a zero in the meshchane list does not rule him out.
 
 ## The Jewish military census of 1874–1875: a bridge to 1858
 
@@ -116,6 +123,8 @@ The column "по последней ревизии состояло — лета
 **Second example:** in an 1834 list of one Podolian shtetl the difference is **+16, not +18**, in every row where both numbers are clear (40→56, 14→30, 13→29), and notes say «причисленъ 1818» [registered 1818]: "per the last revision" means the state of about **1818**, when the 7th revision was finished, not 1816. Bridge down: age in 1834 − 16.
 → **Calculate the difference between the columns: it will name the previous rung.** Between the canonical revisions there are interim censuses and supplementary lists.
 
+Supplements are bound into the same book: a revision of 1816 may contain lists up to 1834, and supplementary skazki run to 1869 (sometimes the 1890s). An age in a supplement is not the revision age, and in the Jewish draft census of 1875 the age "per the last revision" is often taken from a supplement, not from 1858.
+
 ## ⚠️ A family number is valid only within its own revision
 
 A well-known rule, but easily broken: a number from the revision of 1850 **cannot** be applied to the revision of 1834. The link between revisions is **only through the column "по последней ревизии"**.
@@ -135,6 +144,9 @@ A real case: the age "13" was taken as being for 1850, which gave a birth year o
 In the lists of 1858 there are often **two family numbers at once: «№ 9 ревизiи» and «№ 10 ревизiи»** [No. 9 of the revision, No. 10 of the revision]. This is a direct reference to the previous revision, and it:
 · lets you **cross-check the extracts** from both revisions without guessing;
 · gives an arithmetic check: the age must grow by exactly the interval between revisions (1850→1858 = +8; by the first column +16).
+
+## 🔑 Bessarabia: an explicit "former number" column
+In the Bessarabian revisions of 1848–54 a column gives the family's number in an earlier revision (often the 8th, sometimes two numbers in one entry); the fields also record reason and year of leaving and the age at the last revision (men only). Use such a column — it is a stated bridge, not a guessed one — but check in every volume which revision it refers to. The rule "never carry a number over" still forbids guessing. Jews there are often in separate volumes or files titled "Jewish society" (one town may have two societies); the 7th and 8th revisions for Bessarabian Jews have not been found online.
 
 ## 🔑 A son's absence from his father's household does NOT refute a transfer to another community
 
@@ -176,6 +188,11 @@ The temptation "relatives lived next to each other, so the household numbers are
 
 Districts were redrawn in the provincial reform of 1775–1785 (many new districts appeared in 1777–1779). Before that a village of a later district could belong to another district or even another province, so its revisions I–III are kept with the records of the old unit — often in RGADA, fond 350 — not in the oblast archive of the new district. Check another researcher's claim ("there are no early revisions", "they are in archive X") against the headings of the files: which district each one names, year by year.
 
+## Recruitment books fill the gaps of lost revisions
+- **Recruit family lists from 1828:** the age per revision and the current age, notes on the dead and on those given up; women are included until the mid-1830s; individual service records give descriptions at age 12–13.
+- **Rotation books (очередные книги)** were drawn up every three years: families in the order of their turn, e.g. one Podolian uezd town in 1829 — 330 souls, a neighbouring shtetl — 141. Check whether such books for your uezd are digitised.
+- Order in these books is the draft queue, not the street (see "Family numbers are comparable only within ONE shtetl").
+
 ## Lessons of 05.12–06.12.2026
 - **Map the volume by the titles of the skazki.** Groups such as "members of town N's Jewish society living in another city (Odessa, Kherson)" sit inside one file; without the map they go unread and part of the family "disappears".
 - **Check coverage by the closing totals** of each skazka: souls read = the total written by the clerk.
@@ -191,3 +208,9 @@ Odnodvortsy are personally free descendants of the 16th–17th-century southern-
 - **Archives split by years.** When an uezd later passed to a new oblast, the early metrical books and revisions stay in the former guberniya's archive and the later ones go to the new oblast's archive. Check both inventories.
 - **Composite volumes.** The uezd's metrical books are often bound by year for all parishes; the village is one part under its own number. Order and search "delo N, the part for such-and-such church".
 
+## Lessons of 08.12.2026
+- **"Per the last revision" is not a record of that revision.** Write "1834 — 51 (by the age column of the 1850 revision, ref. …)"; a household number or "was recorded" taken from a sheet you have not seen — at most 🟡.
+
+- **The women's half at once.** For every household hit, read the women's page of the same spread right away: a mother's or wife's name (and her patronymic) can settle identity — or show that a "daughter" belongs to another household.
+
+- **Identity across rungs** needs the three signs (see `verifying-genealogy-findings`); a recomputed age is one measurement.

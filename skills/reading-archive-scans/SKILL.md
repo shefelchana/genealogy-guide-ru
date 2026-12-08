@@ -66,6 +66,8 @@ Printed title pages are much blacker than handwritten ones — `--mode printed` 
 
 🔴 **The file caption, and even the heading of the first list, describe only the beginning of the volume.** A volume captioned as the revision list of one district town turned out to be a compilation: the lists of several shtetls of the district one after another, then late supplementary lists (omitted persons, new arrivals) and papers attached to the file. Build the map **by headings** before any split: one row per section — place, date of the list, first and last frame; supplementary lists and attachments as separate rows. Split agents' ranges by the map and brief them "frames 214–388: list of shtetl N dated … (per the map)", never "the list of shtetl N". Record a zero against a section of the map, not against the file caption.
 
+**Finding the Jewish block in an unindexed revision book:** open the estates in turn (merchants, meshchane, artisans, Jews, farmers, honorary citizens); Jewish households run as one continuous block, recognisable by given names (Pyotr, Pavel, Ivan — not Jewish; Yakov, Abrum, Menakhem, Itsko — likely Jewish). The section ends with an attestation signed by the rabbi or the elders — use it to mark the block's end. Supplements to an earlier revision may be bound into the same book: map them as separate rows. Bessarabian revision pages may hold 100+ entries — budget crops accordingly.
+
 ### 4. The spread trap — the main cause of false "not found"
 
 It comes in two forms, and **you must check on the spot by opening two neighbouring pages**:
@@ -104,7 +106,7 @@ The same goes for metrical books: the parish copy and the consistory copy are tw
 - [ ] 4. Check whether there is a second shoot of the same file
 - [ ] 5. Check adjacent sources in which the same family must surface:
        recruit lists, family lists, metrical books, kahal tax registers
-- [ ] 6. Only after that — a request to the archive, and a targeted one
+- [ ] 6. Only after that — record the exact reference as \"not digitised\"; whether to write to the archive is the researcher's decision
 ```
 A targeted request ("двори 193–292 відсутні, розрив між стор. 450 і 454" [households 193–292 are missing, gap between pp. 450 and 454]) is cheaper and faster than a thematic one ("find the Feigel family").
 
@@ -121,7 +123,7 @@ To get the list: POST to `commons.wikimedia.org/w/api.php`, `list=allimages&aipr
 ```
 https://thumb.wikimedia.org/wikipedia/commons/thumb/<pr/prefix>/<NAME>/pageN-3840px-<NAME>.jpg
 ```
-· the width is **only 1280 or 3840**, otherwise HTTP 400;
+· widths 1280, 1920 and 3840 answer (checked 08.12.2026), other values may give HTTP 400; for a reading a conclusion rests on — 1920 or 3840;
 · from the URL that api.php returns, **cut off the tail `?utm_source=…`** — with it the server answers with an error.
 · **⚠️ Do not trust the width the API reports.** On 21 November 2026 api.php (`iiurlwidth=1920`) answered `thumbwidth: 1920`, while the `thumburl` itself pointed to `pageN-500px-…`: agents read 500-px pages and could report a false zero. → **Put the width into the path yourself** (`/pageN-1920px-<NAME>.jpg`, or 1280 / 3840 — use a width the server actually serves; 2000 gave an error page), drop `?utm…`, and **after downloading check the real width of the JPEG** (and its size: a 3 KB "page" is an error page). A page narrower than requested is not "no entry" — download it again at the right width.
 · **A 429 on `upload.` may not apply to `thumb.`**: the limit is on the host, not on the volume, so range requests to `upload.` get the same 429; try the same `/thumb/` path on `thumb.wikimedia.org` before writing "unavailable".
@@ -210,6 +212,8 @@ Within the same series of books the orientation changes from file to file: portr
 In one series: in two files the Russian entries are on **even** frames, in three others on **odd** ones. A rule derived from one file **does not work** on the next.
 ✅ Determine afresh **in each file**, by opening two or three frames in a row.
 
+✅ **Use the two dates as a reading check.** Each bilingual entry carries a Jewish date and a Julian one; convert one into the other — a mismatch means a misread digit or a misread line, not a calendar quirk. Alphabetical books (where they survive — in Bessarabia only for the two largest towns) are an entry point, not the record: find the entry there, then read the full act. Read the margins too: a note on a later baptism or legitimation opens a separate branch.
+
 ## ⚠️ Captions on Commons can be false — read the cover BEFORE working
 
 Verified on one batch three times running: a fond code that is not in the archive's finding aids; a file number missing from the digitisation; and a **substitution of contents** — the file is captioned "family list by districts of the guberniya", and inside is an ordinary list of Christians of a single town.
@@ -278,3 +282,8 @@ The certifying inscription of a file says **how many sheets are bound in it**. I
 ## Lessons of 05.12–06.12.2026
 - **A screenshot of a viewer is not a reading.** Viewers serve a reduced image: ~15 px per letter, where «н» and «з» with a descending loop look alike. A surname read on a screenshot as «…нбергъ» proved at full resolution to be «…збаркъ» — a different family. For a disputed letter get full resolution (~40–45 px per letter; FamilySearch DeepZoom top-level tiles — `searching-familysearch-films`) and compare it with the same letter written by the same hand on the same spread, in words whose reading is certain. Save both crops side by side.
 - **Revision volumes: coverage by closing totals.** Each skazka ends with a total of souls; the number of entries read must match it. Faded sheets are logged as "not read", not "no".
+
+## Lessons of 08.12.2026
+- **Native resolution for a conclusion:** a reading a conclusion rests on comes from the embedded PDF JPEG or a scan ≥ 1920 px; the crop includes the deciding cells (the row with its column heads, not just the name). A 🟡 set from a reduced preview goes on a list for re-reading at full resolution.
+
+- **Commons previews:** 1280, 1920 and 3840 px all answer (checked 08.12.2026); other widths may give HTTP 400. A reading a conclusion rests on — ≥ 1920 px or the embedded JPEG; the evidential crop — 3840 px or the embedded JPEG.

@@ -46,3 +46,9 @@ Publication, date, issue number, section, page/column, link; verbatim (in the or
 - A page number in an annual index often means a **column** of the whole volume, not a page of the issue.
 
 See also: `reading-hebrew-yiddish-sources`, `verifying-genealogy-findings`.
+
+## Lessons of 08.12.2026
+- **Hebrew press to cover:** HaMelitz (Odessa 1860, St Petersburg 1871–1904) with the Yiddish supplement Kol Mevaser (1862–69, separately to 1872) — correspondences from shtetls; HaMagid (from 1856), with a donor-list index on JewishGen. Bessarabian Russian-language papers (oblast/guberniya gazettes, «Бессарабия», «Бессарабская почта», «Бессарабское слово», «Друг») carry property sales, weddings, obituaries — check the holdings first.
+
+- **Agunah notices** (Hebrew press from 1856): a deserted wife or her relatives describe the missing husband — given name, **father's name**, home town, age, height, hair, scars, which rabbi to contact. A ready identity card: search by **father's name + town**, not by surname. Record who placed the notice (the wife or her relatives — relatives name a ready FAN circle). A study of 1857–96 notices sorts the deserted wives into eight groups, including men who left two or more wives (per secondary summary). Physical marks and age separate namesakes.
+- **Draft-evader notices** in guberniya gazettes: the evader and his brothers by name, the 300-rouble fine on the family; some volumes have an index of Jewish names by notice number.

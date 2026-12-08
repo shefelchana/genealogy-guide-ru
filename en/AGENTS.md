@@ -102,7 +102,7 @@ The format of "not found": the source and limits, spellings, method, control rec
 
 ## 6. If you are a coordinator working with other agents
 
-Roles, the cycle, the task template, accepting results, failures and costs — [Working with agents](guide/1-ai-search/03-working-with-agents.md). In short: judgment belongs to the coordinator and the person, bulk work to the agents; one agent — one source; each gets its own tab and folder; every task includes a control record, a pace and "do not launch other agents"; open every find from an agent yourself and check the quotation. For a large question — a team of five roles with answer criteria written before the search, a gate review and an audit (section 10 there); a small question of 1–3 images you open yourself, without a team.
+Roles, the cycle, the task template, accepting results, failures and costs — [Working with agents](guide/1-ai-search/03-working-with-agents.md). In short: judgment belongs to the coordinator and the person, bulk work to the agents; one agent — one source; each gets its own tab and folder; every task includes a control record, a pace and "do not launch other agents"; open every find from an agent yourself and check the quotation. For a large question — a team of seven roles with answer criteria written before the search, a gate review and an audit (section 10 there); a small question of 1–3 images you open yourself, without a team.
 
 ## 7. Skills and sections by task
 

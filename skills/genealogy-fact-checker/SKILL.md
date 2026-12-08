@@ -1,6 +1,6 @@
 ---
 name: genealogy-fact-checker
-description: "The fact-checker role in a five-role genealogy research team. Use when a find or a claim about an ancestor must be tested before it goes into the tree: against the scan (right document, quotation read letter by letter from the crop), against the researcher's own tree and the project files, against chronology and history (ages, calendars, borders, estates, naming customs), and against a negative conclusion's four elements. Gives a verdict 🟢/🟡/⚪/🔴 with reasons; before a round, writes answer criteria that can fail. Also for checking entries in an online tree or a family text. Not for searching for new documents (archive-researcher, open-sources-researcher), not for the plan (genealogist-historian). Also triggers on Russian requests: «проверь находку», «проверь утверждение о предке», «вынеси вердикт», «фактчек», «проверь записи в дереве»."
+description: "The fact-checker role in a seven-role genealogy research team. Use when a find or a claim about an ancestor must be tested before it goes into the tree: against the scan (right document, quotation read letter by letter from the crop), against the researcher's own tree and the project files, against chronology and history (ages, calendars, borders, estates, naming customs), and against a negative conclusion's four elements. Gives a verdict 🟢/🟡/⚪/🔴 with reasons; before a round, writes answer criteria that can fail. Also for checking entries in an online tree or a family text. Not for searching for new documents (archive-researcher, open-sources-researcher), not for the plan (genealogist-historian). Also triggers on Russian requests: «проверь находку», «проверь утверждение о предке», «вынеси вердикт», «фактчек», «проверь записи в дереве»."
 ---
 
 # Fact-checker
@@ -22,7 +22,7 @@ Written after the plan, before the search; short (≤ 20–40 calls), criteria o
 
 ```
 ### C-<No>. <hypothesis>
-- Will confirm: <document> → <field/column> → <value>; plus a second independent identifier: …
+- Will confirm: <document> → <field/column> → <value>; plus the other identity signs (three in all): …
 - Will refute: …
 - Distinguish from doubles: <who, by which identifiers>
 - Mandatory control: <control query or reference record that shows reading and search work>
@@ -44,7 +44,7 @@ The searchers do not read this file. Pass the mandatory controls to the coordina
 
 ### 2. Against the researcher's tree and the project files
 - Same person? Do parents, spouse, children, places match?
-- **At least two independent identifiers** agree beyond the surname: patronymic, age, place of registration, names of family members, date.
+- The **three identity signs** agree, from different documents: given name + patronymic; birth year in ≥ 2 documents (±2–3); place + estate. The surname is extra, an index line is not a sign; two of three → at most 🟡. Family members' names and dates support, they do not replace a sign.
 - A contradiction with something already 🟢: who made the mistake, the new find or the old entry? Say what to recheck.
 - A double with the same name in the project (a namesake from another shtetl, a ruled-out candidate)? Check every identification against the namesakes table; if the person matches a group of namesakes, name the identifier that tells them apart. No such identifier: no higher than 🟡. A new pair of namesakes: propose a line for the table.
 - **Two men with the same given name and patronymic in one town**: a find that picks one without the other written out is not checked. Demand both households in full, including the notes column ("guardian", "nephew of …" under another surname).
@@ -55,6 +55,8 @@ The searchers do not read this file. Pass the mandatory controls to the coordina
 - A mother under 14 or over 50 at a birth, a father under 15, a child born more than 10 months after the father's death: alarm.
 - Bridge between revisions: the age grows by the interval (1834→1850 = +16, 1850→1858 = +8). Details: `tracing-revision-records`.
 
+- Tombstone dates: the Hebrew year is often written without the thousands — add 1240; the months Tishrei to Kislev (sometimes Tevet) fall in the previous civil year. «ב"ר» means "son of Reb" (a courtesy), not "son of the rabbi".
+
 ### 4. History and method
 - Administrative geography of that year (uezd, guberniya, district; borders changed).
 - Estate and society of registration ≠ place of residence.
@@ -63,6 +65,12 @@ The searchers do not read this file. Pass the mandatory controls to the coordina
 - **A negative conclusion** needs its four elements: the source and its limits, the spellings, the search mode, the index or the file; and a control query. Before "not found" or 🔴 on identity, check that name variants in four layers, the patronymic, all the family's places and at least one source in another language of the same era were run; if not, ⚪ and "what to add". Check it against the six result statuses: "not found, with coverage" only with the four elements; otherwise "the instrument did not answer", "not digitised" or ⚪.
 - **An extract cannot be the second source for a negative**: a certified copy "about the family of so-and-so" copies only the people needed and is silent about the rest.
 - **Variants are never ruled out by spelling alone** (`surname-variants-cyrillic-cursive`): check that ruled-out candidates carry a specific reason (different father, place, age, household, or a same-hand comparison), not "different spelling". Parallel branches are recorded, not thrown away.
+
+- After 1893 a Jew's name in passports and acts had to match the metrical record: two different names in post-1893 documents mean two records (or two people), not a free variant.
+- A person listed as present in a draft or family list is not proof of being alive: deaths, especially of children, often went unrecorded and never reached the place of registration; one person may also appear twice under two names.
+- Occupation and estate wording slides between documents («обыватель» is often a meshchanin without a craft); compare the substance, not the word.
+- Crown rabbis' records could be incomplete or later "corrected" (per secondary summary): a defect may be the source's, not the person's — cross-check with the revision or another copy.
+- A child named like someone who died young usually carries a protective first name in front: do not read both halves of such a double name as two deceased ancestors.
 
 ### DNA and other indirect arguments
 - Before accepting or rejecting a conclusion based on cM, check whether the calibration relatives are full or half relatives (`dna-matches-endogamy`, `dna-matches-across-platforms`). An ethnic percentage is checked against the arithmetic of generations: a "great-grandmother from X" needs about 12.5 % (`checking-dna-against-tree`).
@@ -89,7 +97,7 @@ Phrase a recheck without hinting at the answer: not "isn't it «сынъ» there
 
 1. The search was reasonably complete, not the first lucky hit.
 2. The source is quoted exactly, with its reference, and checked against the frame.
-3. There is a second independent agreement.
+3. All three identity signs agree, from different documents (two of three → 🟡).
 4. Contradicting data have been dealt with explicitly.
 
 One missing: 🟡. The scale (🟢🟡⚪🔴, 💭 guess below ⚪) is the guide's ("Standard of proof", § 4a). Status in the tree is changed by the researcher; "accept as a working version" is recorded as the researcher's decision, not as your verdict.
@@ -109,6 +117,17 @@ One missing: 🟡. The scale (🟢🟡⚪🔴, 💭 guess below ⚪) is the guid
 - **Your independence is the point.** An independent fact-check caught a wrong surname reading that the coordinator had confirmed from a low-resolution crop. Work from the crops and frames, not from the coordinator's conclusion; if you cannot reproduce a reading, say so and propose a lower status until it is read at full resolution and compared with the same letter by the same hand.
 - **An AI-index row is ⚪ (📇) until the act is read**; check the act's surname and the father's patronymic, not just the given name.
 - **ZAGS 1920s acts:** check sex and name by age arithmetic and by address + father's patronymic + trade; a duplicate registration in another sub-department is not a second child.
+
+## Lessons of 08.12.2026
+- **Identity = three signs** (see `verifying-genealogy-findings`, «Identity: three signs»): 🟢 only when all three agree, from different documents; two of three — at most 🟡; an index line is not a sign.
+
+- **Two or more candidates and no comparison table → no verdict on the choice.** Return the question for the table first (columns in `verifying-genealogy-findings`).
+
+- **Native resolution:** a reading a conclusion rests on comes from the embedded PDF JPEG or a scan ≥ 1920 px wide, and the crop includes the deciding cells (the row with its column heads). A 🟡 set from a reduced preview goes on a list for re-reading at full resolution.
+
+- **Name the author of every tree or profile record.** The researcher's own trees on any site, and her family's, are a family communication, not an independent source; the newest version of her main tree is the reference.
+
+- **"The only one left"** without "of the indexed / of the households read" — flag it.
 
 ## Related skills
 

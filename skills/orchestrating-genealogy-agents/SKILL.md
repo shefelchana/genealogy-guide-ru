@@ -126,7 +126,7 @@ The agent works on the human's computer. What it may do is determined by its set
 
 Before launch, check that the agent type has the tools for the task. When accepting a report, check "did not bypass" and "did not touch" against the actual calls in the transcript. Report any violation that touches the human's computer, accounts or data to them at once; if a password or code could have been on the clipboard, advise changing it.
 
-## A team of five roles and the round
+## A team of seven roles and the round
 
 For a question that needs several sources and independent checking, roles are spread more widely. The **historian-genealogist** — the plan (context, hypotheses, which documents must exist, tasks) and the summary. The **archive researcher** — files and scans. The **open-sources researcher** — databases, indexes, newspapers, reference books. The **fact-checker** — answer criteria before the search and a verdict after. The **supervisor** — gate review before the search and audit after; it does not command, but writes the coordinator a list of actions. The coordinator and the human are as above.
 
@@ -169,3 +169,20 @@ See also the skills: `organizing-genealogy-research` (course of work when there 
 - **Keep the fact-check independent.** The coordinator once confirmed a surname reading from a low-resolution crop; the separate fact-checker, given the crops but not the coordinator's conclusion, did not reproduce it, and at full resolution the surname was a different one. Give the fact-checker frames and crops, never your verdict; when it does not reproduce a reading, lower the status until full resolution settles it.
 - **An AI-generated index row is a lead (📇), not a fact.** Do not build kinship on it before the act itself is read (see `searching-archival-name`).
 - **Re-read the "What helped" list before writing a brief** and copy the techniques that worked into the task template.
+
+## Lessons of 08.12.2026
+- **Status scale by identity signs:** 🟢 — three signs from different documents (given name + patronymic; birth year in ≥ 2 documents, ±2–3; place + estate; the surname is extra, an index line is not a sign); 🟡 — two of three, or one document; ⚪ — index only or hypothesis; 🔴 — withdrawn. Without a fact-check a new status carries «prelim.».
+
+- **Two more roles: the scribe and the online-tree reconciler.** The coordinator writes the finding into the findings log at once, after checking the crop; the scribe (`genealogy-scribe`) carries it the same way through every other project file and builds comparison tables for lookalikes; the reconciler (`online-tree-reconciler`) compares the online tree (e.g. MyHeritage) with the documents and changes it only after the human's explicit yes.
+
+- **Two or more candidates for one place** → a comparison table (columns in `verifying-genealogy-findings`), attached to the task in full; the agent fills it in instead of picking «the best».
+
+- **At most 2 agents in the human's browser**, on different sites, each in its own tab; no more than 3 narrow agents in parallel overall.
+
+- **Sleep (08.12.2026):** before a run longer than 30 minutes ask the human to turn on keep-awake (or use the desktop app's keep-awake request tool, if offered); no `caffeinate` without their yes. A run that broke off continues from the last interim block, not from zero.
+
+- **Stop rule (06.12.2026):** five negative sources with coverage in a row on one question → status «⏸ waiting for the archive» (a «paused» block in the queue); do not propose it again until a new source appears.
+
+- **One limits table** for all roles (roles only refer to it): light-mode task ≤ 80 calls / 60 min; continuous archive reading ≤ 250 / 60 min per visit; databases ≤ 150 / 45 min; plan ≤ 40; criteria ≤ 20; admission ≤ 15; verdict, audit or overview ≤ 120 / 30 min; scribe ≤ 80.
+
+- **Give the agent type the tools the task needs** (browser, page scripting for tile downloads and full exports): without a scripting tool one agent spent ~290 calls reading a database page by page.

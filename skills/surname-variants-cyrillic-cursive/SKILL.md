@@ -47,6 +47,9 @@ The list is a net, not a dictionary: a form missing from it is not "impossible".
 | **и ↔ н ↔ п** | the connecting stroke's height decides | compare with known и/н/п in the same hand |
 | **л ↔ м** | м = л with an extra hook | |
 | **е ↔ с**, **ъ ↔ ь ↔ ѣ** | mostly OCR and indexers of printed text | |
+| **а ↔ о**, **ц ↔ у**, **к ↔ х**, **г ↔ ч** | lower-case pairs listed by Beider for Russian cursive | compare with certain forms on the same frame |
+| **ю ↔ «іо»**, **ф ↔ «ер»** | a joined ligature reads as two letters and back | count the strokes of the joined group |
+| capitals **Г/Т, М/Т, Б/В, К/Н, Ш/Щ** | capitals differ only by one stroke or a tail | find the same capital in a common word of the same hand |
 | capital letter lost | OCR of pre-1918 print often drops the first letter | search without it (the script gives the regex) |
 
 ### 2. Vowels: е / а / и / ей / ай
@@ -83,6 +86,12 @@ German writes ff/ll between vowels (Koffler-type forms), Polish and Russian usua
 - **German words and look-alike surnames**: a common noun that is also a surname (for example *Spiegel*, "mirror") vs a similar-sounding surname; such a family is excluded only after its own documents (wives' maiden names, fathers, towns) show no link — not because "it is a different word".
 - **Same skeleton, different root**: a neighbour in the same town with a similar surname is not proof of a variant (check the Beider–Morse index, see `verifying-genealogy-findings`) — and not proof of a different family either.
 
+### 9. Given names: synonyms, not only spellings
+- **Sacred name ↔ vernacular name are search synonyms:** Leyb = Arye or Yehuda; Volf = Zeev or Binyamin; Ber = Dov or Issachar (Beider). Search the synonyms in Hebrew/Yiddish sources (press, tombstones); a name in a Russian paper is not the name in a synagogue or tombstone text.
+- **Search in the original forms:** Abram, not Abraham; Berel, not Bernard; Srul, not Israel; Rukhlya, not Rachel. Two or three given names for one person are normal.
+- **Register depends on the act:** metrical books use vernacular forms (Moshko, Shliomka), marriage and divorce records biblical ones; offices wrote "Iosif, he is also Iosel". "He is also" links forms **within one Hebrew base only** — Shlema (Shlomo) and Shulim (Shalom) are different names even though both became "Solomon".
+- **From 1893** passports and acts had to use the name exactly as in the metrical record; a different name in a post-1893 document points to a second record, not to a free variant.
+- **Surname types by region (Beider):** in Podolia and Volhynia many metronymics and artificial German-Yiddish surnames; toponymic surnames are about a third. A toponymic surname was given to people who **came from** the place, not to those living there — it points to an ancestor's origin. An artificial surname shared by unrelated families is normal. The language of a surname says nothing about its age: most date from around 1804.
 
 ## Same-hand comparison — procedure for scans
 Use it when a disputed form (e.g. -ферь vs -фель, ф vs р, with or without т) decides whether a line is "ours".

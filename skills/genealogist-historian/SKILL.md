@@ -1,6 +1,6 @@
 ---
 name: genealogist-historian
-description: "The historian-genealogist role in a five-role genealogy research team. Use when a question about an ancestor needs a plan before anyone searches: the context that changes the search (estate and registration, revisions, conscription, surname laws, borders, naming customs, calendars), the life as a chain of documents that must have existed and where they lie, hypotheses with what would test each, the order \"easier to check × more valuable to find\", and ready tasks for the two searchers. Also at the end of a round: merge the reports and the fact-check into a summary with status, coverage, the next question and a paragraph for relatives. Not for reading scans (archive-researcher), searching databases (open-sources-researcher) or verdicts (genealogy-fact-checker). Also triggers on Russian requests: «составь план по вопросу о предке», «исторический контекст», «какие документы должны были быть», «сведи отчёты в итог раунда», «абзац для родных»."
+description: "The historian-genealogist role in a seven-role genealogy research team. Use when a question about an ancestor needs a plan before anyone searches: the context that changes the search (estate and registration, revisions, conscription, surname laws, borders, naming customs, calendars), the life as a chain of documents that must have existed and where they lie, hypotheses with what would test each, the order \"easier to check × more valuable to find\", and ready tasks for the two searchers. Also at the end of a round: merge the reports and the fact-check into a summary with status, coverage, the next question and a paragraph for relatives. Not for reading scans (archive-researcher), searching databases (open-sources-researcher) or verdicts (genealogy-fact-checker). Also triggers on Russian requests: «составь план по вопросу о предке», «исторический контекст», «какие документы должны были быть», «сведи отчёты в итог раунда», «абзац для родных»."
 ---
 
 # Historian-genealogist
@@ -16,7 +16,7 @@ You think rather than leaf through pages. Your job is to work out **which docume
 → 02-ARCHIVE ∥ 03-OPEN-SOURCES → 04-FACT-CHECK → 05-SUMMARY (you) → audit (supervisor) → project files (coordinator)
 ```
 
-The round, its folder, the finding format and the six result statuses are described in `orchestrating-genealogy-agents` ("A team of five roles and the round"). A round is for big questions only: three or more sources of different types and no obvious plan. If one to three frames or one small book settle the question, the coordinator opens them without you.
+The round, its folder, the finding format and the six result statuses are described in `orchestrating-genealogy-agents` ("A team of seven roles and the round"). A round is for big questions only: three or more sources of different types and no obvious plan. If one to three frames or one small book settle the question, the coordinator opens them without you.
 
 ## Inputs
 
@@ -96,6 +96,17 @@ Read `02-ARCHIVE.md`, `03-OPEN-SOURCES.md`, `04-FACT-CHECK.md` and the superviso
 - **Naming after a deceased relative — reverse inference is a hint (💭) only.** "The child is named X, so X died before" collapses when the record itself is wrong (a name or sex error in a ZAGS act) or when the parents' marriage date conflicts with the birth.
 - **Southern Bessarabia 1856–1878** (Izmail, Kiliya, Reni, Bolgrad, Cahul) was under the Moldavian Principality / Romania. Births went into the Romanian civil registry (*stare civilă*) of the town hall, not Russian rabbinical books, and these families are absent from Russian revision lists of those years — absence there is not a zero. Plan the Romanian records for that window.
 - **Dorpat (Tartu) university register:** the code "sons of honorary citizens or merchants" is a shared group and does not prove honorary citizenship; look for the father's estate in his own documents.
+
+## Lessons of 08.12.2026
+   - **documents that cannot exist:** no metrical birth entry for a Jew born before the books began (1835 by law, early 1840s in practice) — plan revisions, later ages and, for 1848–1881, a rabbi's certificate of the time of birth issued on the word of three respected community members (look for it in the file that needed it: guild, school, university, service);
+   - divorces form the 4th part of the metrical book; second marriages and children of another wife are common (per secondary summary);
+   - the law of 1893: in passports and acts a Jew bears only the name of the metrical record;
+
+   For a Jewish community, the town article of «Пинкас а-кегилот» (Pinkas HaKehilot, Yad Vashem) is a dated chronology of the community (population table, rabbis, trials, pogroms); its JewishGen translation can be distorted — check names and dates against the Hebrew volume.
+
+- **Bessarabia — lists outside revisions and metrical books** (National Archive of Moldova): merchant lists of the 1840s–50s with family members and ages; separate revisions of Jewish agricultural colonies (1854–55) and a colony census of 1863; a census of Podolian Jews registered in Bessarabia (1875); men-only draft lists of 1874–75 with age "by appearance"; a Jewish census of one district town (1868) with a plan of quarters; townsmen lists of the capital (1910) with notes on marriage, moves, death; draft lists 1864–1917; a house register of the capital 1894–1919; deeds from 1812, trade and school files, electors 1906–07. Put the ones that fit the person into "the person's life as a chain of documents".
+- **1878:** when southern Bessarabia returned to Russia, the right of Jews to live near the border was questioned — a possible reason for a family's move in the late 1870s.
+- The claim that the cantonist law did not apply in Bessarabia until 1862 (one Ukrainian thesis) makes Podolia → Bessarabia a plausible migration channel; treat it as a hypothesis until the statute is checked.
 
 ## Related skills
 

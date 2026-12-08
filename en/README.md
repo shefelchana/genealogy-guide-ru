@@ -53,7 +53,7 @@ The route, checking results and scenarios are a general method for everyone; the
 |---|---|
 | [Search route](guide/1-ai-search/01-search-route.md) | the "question → place → source → index → scan → verification → record" scheme: the output of each step, what to give AI, what to check yourself |
 | [Prompt library](guide/1-ai-search/02-prompt-library.md) | ready-made prompts by route step; the closing line against answers "from memory"; which prompts are for a chat and which for an agent with a browser |
-| [Working with agents](guide/1-ai-search/03-working-with-agents.md) | roles, the work cycle, how to split the work, a task template, accepting results, failures, memory between sessions, costs; a team of five roles and the round, the safety of the researcher's computer, searching wide |
+| [Working with agents](guide/1-ai-search/03-working-with-agents.md) | roles, the work cycle, how to split the work, a task template, accepting results, failures, memory between sessions, costs; a team of seven roles and the round, the safety of the researcher's computer, searching wide |
 | [Checking results](guide/1-ai-search/04-checking-results.md) | what to do with an AI answer: address and quotation, two reading passes, "not found" with coverage, status of a find |
 | [AI tools](guide/1-ai-search/05-ai-tools.md) | what Claude and Gemini can do, risks, other people's experience of reading manuscripts, browser agents, which tool for what |
 | [Skills for Claude](guide/1-ai-search/06-skills.md) | which skills the guide provides, when they trigger, how to install |
@@ -133,14 +133,14 @@ The route, checking results and scenarios are a general method for everyone; the
 | [examples/](examples/README.md) | [A worked example for beginners](examples/worked-example-for-beginners.md) · [Examples of finds](examples/example-finds.md) and a [case study of a search from a newspaper to a family](examples/case-study-newspaper-to-family.md) |
 | [templates/](templates/README.md) | Templates: [finding record](templates/finding.md), [persons](templates/persons.md), [hypothesis](templates/hypothesis.md), [research log](templates/research-log.md), [source register](templates/source-register.md), [timeline](templates/timeline.md), [place guide](templates/place-guide.md), ["Continue from here"](templates/continue-from-here.md), [letter to an archive](templates/letter-to-archive.md) |
 | [skills/](../skills/README.md) | Skills for Claude — the same methods in the form of instructions for AI (in English) |
-| [agents/](agents/archive-mechanic.md) | Agent definitions for Claude Code: the five-role team — [genealogist-historian](agents/genealogist-historian.md), [archive-researcher](agents/archive-researcher.md), [open-sources-researcher](agents/open-sources-researcher.md), [genealogy-fact-checker](agents/genealogy-fact-checker.md), [genealogy-supervisor](agents/genealogy-supervisor.md); helpers — [archive-mechanic](agents/archive-mechanic.md), [archive-transcriber](agents/archive-transcriber.md) |
+| [agents/](agents/archive-mechanic.md) | Agent definitions for Claude Code: the seven-role team — [genealogist-historian](agents/genealogist-historian.md), [archive-researcher](agents/archive-researcher.md), [open-sources-researcher](agents/open-sources-researcher.md), [genealogy-fact-checker](agents/genealogy-fact-checker.md), [genealogy-supervisor](agents/genealogy-supervisor.md), [genealogy-scribe](agents/genealogy-scribe.md), [online-tree-reconciler](agents/online-tree-reconciler.md); helpers — [archive-mechanic](agents/archive-mechanic.md), [archive-transcriber](agents/archive-transcriber.md) |
 | [AGENTS.md](AGENTS.md), [llms.txt](llms.txt) | instructions and a map of the guide for AI agents |
 
 The five rules that save months are in the [Quick start](guide/0-start/01-quick-start.md); the rules for AI are in [AGENTS.md](AGENTS.md).
 
 ## Skills for Claude — how to install
 
-The [skills/](../skills/README.md) folder contains 46 skills: from the first conversation ("I want to find my ancestors") to reading scans, revisions, pogrom databases, cemeteries, DNA, writing the family history and a research showcase. Claude loads the right skill itself when the task fits. Details — [Skills for Claude](guide/1-ai-search/06-skills.md).
+The [skills/](../skills/README.md) folder contains 48 skills: from the first conversation ("I want to find my ancestors") to reading scans, revisions, pogrom databases, cemeteries, DNA, writing the family history and a research showcase. Claude loads the right skill itself when the task fits. Details — [Skills for Claude](guide/1-ai-search/06-skills.md).
 
 All skills are written in English; each description also lists Russian trigger phrases, so the skills work with requests in either language.
 
@@ -157,6 +157,16 @@ All skills are written in English; each description also lists Russian trigger p
 More details and limitations — [skills/README.md](../skills/README.md).
 
 **Via Agensi.** The skill pack is also on the Agensi marketplace (new skills reach it with a delay); an agent connected to Agensi loads the right skill by itself, with no files to install: [English edition](https://www.agensi.io/skills/jewish-genealogy-toolkit-english-russian-empire-ussr) (subscription with updates) or [one-time](https://www.agensi.io/skills/jewish-genealogy-toolkit-one-time-russian-empire-ussr); [Russian edition](https://www.agensi.io/skills/genealogy-toolkit-russian-edition-ussr-jewish-roots) (subscription) or [one-time](https://www.agensi.io/skills/genealogy-toolkit-russian-one-time-ussr-jewish-roots). Here on GitHub the skills stay free and open (CC BY 4.0).
+
+## What's new in 0.5.14
+
+Lessons from the author's research of 8 December 2026 and a digest of Jewish-genealogy methodology; examples anonymised. Details are in the Russian chapters.
+
+- **Lookalikes and namesakes — a comparison table:** two or more candidates for one place in the tree are compared in a table (name + patronymic, birth year from how many documents, place + estate, family, image or index, what sets each apart, what would rule it out), not by picking «the best» in prose; «the only one left» only with coverage.
+- **Three identity signs:** given name + patronymic; birth year in two or more documents; place + estate. The surname is extra, an index line is not a sign; two of three — at most 🟡. The team's status scale follows this rule.
+- **A seven-role team:** new skills and agents [`genealogy-scribe`](../skills/genealogy-scribe/SKILL.md) (carries each finding through all project files, keeps lookalike tables, runs a consistency check) and [`online-tree-reconciler`](../skills/online-tree-reconciler/SKILL.md) (compares the online tree, e.g. MyHeritage, with the documents; edits only after the researcher's yes).
+- **Methodology digest (confirmed techniques only):** «no document was expected» zeros built into the record system; supplementary revisions of 1800 and 1818 and the 1806–1808 census; the «former number» column in Bessarabian revisions; recruitment and rotation books; sacred and vernacular names as search synonyms, the 1893 name law; agunah and draft-evader notices; tombstone symbols and dates; finding the Jewish block in an unindexed revision; the bilingual date as a reading check.
+- **Agents:** at most two agents in the person's browser; FamilySearch frames as DeepZoom tiles, not viewer clicks; Commons previews 1280, 1920 and 3840 px (≥ 1920 or the embedded JPEG for a conclusion); the «five zeros in a row» stop rule; one limits table; keep-awake before long runs.
 
 ## What's new in 0.5.13
 

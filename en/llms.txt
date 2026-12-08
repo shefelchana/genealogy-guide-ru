@@ -27,7 +27,7 @@ Rules for the AI agent: every find comes with an address (archive, file, frame o
 
 - [Search route](guide/1-ai-search/01-search-route.md): the main text on the route; the output of each step, what to give AI, what to check
 - [Prompt library](guide/1-ai-search/02-prompt-library.md): ready-made prompts; the closing line "not from memory"; prompts for a chat and for an agent with a browser
-- [Working with agents](guide/1-ai-search/03-working-with-agents.md): roles, the cycle, a task template, accepting results, failures, memory, costs; a team of five roles and the round (criteria before the search, gate review, audit, limits), the safety of the researcher's computer, searching wide
+- [Working with agents](guide/1-ai-search/03-working-with-agents.md): roles, the cycle, a task template, accepting results, failures, memory, costs; a team of seven roles and the round (criteria before the search, gate review, audit, limits), the safety of the researcher's computer, searching wide
 - [Checking results](guide/1-ai-search/04-checking-results.md): how to check an AI answer, two reading passes, status of a find, what AI does not do
 - [AI tools](guide/1-ai-search/05-ai-tools.md): what Claude, Gemini and others can do; risks; which tool for what
 - [Skills for Claude](guide/1-ai-search/06-skills.md): the list of skills by route step and installation
@@ -84,7 +84,9 @@ Practice:
 - [genealogy-intake](../skills/genealogy-intake/SKILL.md): the first conversation, project files, the first question and plan
 - [search-logic-navigator](../skills/search-logic-navigator/SKILL.md): forks in the search route
 - [verifying-genealogy-findings](../skills/verifying-genealogy-findings/SKILL.md): verifying finds and negative conclusions
-- [orchestrating-genealogy-agents](../skills/orchestrating-genealogy-agents/SKILL.md): tasks for agents and accepting reports; a team of five roles, the round, the safety of the person's computer
+- [orchestrating-genealogy-agents](../skills/orchestrating-genealogy-agents/SKILL.md): tasks for agents and accepting reports; a team of seven roles, the round, the safety of the person's computer
+- [genealogy-scribe](../skills/genealogy-scribe/SKILL.md): the team scribe — carries each finding through all project files, lookalike comparison tables, consistency check, list of changes for the online tree
+- [online-tree-reconciler](../skills/online-tree-reconciler/SKILL.md): online-tree reconciler (e.g. MyHeritage) — GEDCOM vs documents, prioritised discrepancies, edits only after the researcher's yes
 - The rest (path ../skills/<name>/SKILL.md): organizing-genealogy-research, research-session-handoff, identifying-places, ukrainian-archives-on-commons, soviet-era-records, researching-holocaust-fates-ukraine, requesting-records-from-ukrainian-archives, tracing-emigrants-to-origin, searching-pogrom-records, researching-jewish-cemeteries, using-community-surname-indexes, searching-jewishgen, searching-familysearch-films, searching-yandex-archives, searching-archival-name, searching-nli-jewish-press, reading-archive-scans, tracing-revision-records, reading-galician-jewish-records, tracing-family-moves-and-registration, reading-hebrew-yiddish-sources, dating-old-photos, interpreting-jewish-family-photos, reconstructing-family-clusters, dna-matches-endogamy, citizenship-by-descent-dossier, writing-family-history, dna-matches-across-platforms, building-research-showcase, building-research-catalogs, building-evidence-matrix, rendering-family-tree, checking-dna-against-tree, choosing-dna-test-by-country-and-goal, dna-raw-data-backup-and-transfer, y-and-mtdna-lineage-testing
 
 ## Optional

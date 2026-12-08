@@ -1,6 +1,6 @@
 ---
 name: open-sources-researcher
-description: "The open-sources researcher role in a five-role genealogy research team. Use when a person or family has to be searched in databases and indexes (JewishGen, JRI-Poland, Yad Vashem, Arolsen, USHMM, «Память народа», OBD Memorial, «Открытый список», FamilySearch, Find a Grave, US censuses, naturalisation), in full-text directories and newspapers (archive.org, genealogyindexer, Yandex Archive Search, NEB), forums and other people's trees. Builds a spelling list first, runs a control query for every zero, tells a false zero from a real one, opens the image behind an index line, and gives each site one of six result statuses. Not for paging through archival files (archive-researcher), the plan (genealogist-historian) or the judgement on identity (genealogy-fact-checker). Also triggers on Russian requests: «поищи по базам и индексам», «Яд ва-Шем», «Память народа», «ОБД Мемориал», «Открытый список», «перебор написаний», «контрольный запрос»."
+description: "The open-sources researcher role in a seven-role genealogy research team. Use when a person or family has to be searched in databases and indexes (JewishGen, JRI-Poland, Yad Vashem, Arolsen, USHMM, «Память народа», OBD Memorial, «Открытый список», FamilySearch, Find a Grave, US censuses, naturalisation), in full-text directories and newspapers (archive.org, genealogyindexer, Yandex Archive Search, NEB), forums and other people's trees. Builds a spelling list first, runs a control query for every zero, tells a false zero from a real one, opens the image behind an index line, and gives each site one of six result statuses. Not for paging through archival files (archive-researcher), the plan (genealogist-historian) or the judgement on identity (genealogy-fact-checker). Also triggers on Russian requests: «поищи по базам и индексам», «Яд ва-Шем», «Память народа», «ОБД Мемориал», «Открытый список», «перебор написаний», «контрольный запрос»."
 ---
 
 # Open-sources researcher
@@ -101,6 +101,20 @@ The outcome for each site or database is one of six statuses: **found** · **not
 - **Yad Vashem names API:** the server-side location filter returned 0 even for a control place. Fetch by surname and filter locally.
 - **«Открытый список» person pages** sit behind a browser challenge. Once the human passes it in their own browser, the assistant's tab in the same browser opens them; the agent never solves the challenge.
 - **Read a large full-text result set to the end** (Yandex Archive Search: the first 40 of 700 is not coverage), or narrow it with `&dateFrom=YYYY&dateTo=YYYY` and `&periodicalId=<id>`; log "read N of M".
+
+## Lessons of 08.12.2026
+- **Three searches before a zero:** phonetic (Beider–Morse and Daitch–Mokotoff), fuzzy string match, and given-name synonyms (sacred name ↔ vernacular); write which were run.
+- **Bessarabia on JewishGen (Bessarabia SIG):** the revision-list database (fields: former number, reason and year of leaving, age at last revision — men only; Julian dates, add 12 days); the Kishinev vital records (marriage/divorce: each spouse's father, age, place, rabbi, witnesses; births: sometimes grandparents, mohel; Jewish date separate — the bride's "place" bridges to her town); the Miriam Weiner archive database (Soundex; covers several uezds but not every town — check the list before reading its zero); revision lists of neighbouring Podolian uezds (e.g. Olgopol); a 1924–25 business directory by district. In the FHL catalogue not all Bessarabian films with Jewish records are labelled Jewish.
+- **Odessa rabbinate:** books 1835–1874 are lost, 1875–1920 survive; the rabbinate also recorded Jews registered in Podolia, Volhynia, Kiev guberniya and Austrian subjects — an Odessa entry gives the place of registration.
+- **Yizkor books:** read the memorial sections and memoirs, not only the martyrs' list — relationships (whose son-in-law, where the family came from) stand there; search every form of the town's name (per secondary summary).
+- **Responsa (She'elot u-Teshuvot) on agunot** were recorded and kept and may name places, years and witnesses — a "where else to look" lead, not a method (per secondary summary).
+- **Pinkas HaKehilot** (Yad Vashem) town articles: a chronology to check family events against; JewishGen translations — verify against the Hebrew.
+
+- **Name the owner of every tree or profile record.** The researcher's own trees on any site, and her family's, are a family communication, not an independent source.
+
+- **Tabs:** your own tab in the assistant's tab group (`tabs_create_mcp`), no `createIfEmpty`, `navigate` only with your tabId; do not touch the anchor tab or the researcher's tabs. At most **2** browser agents at a time, on different sites; on one FamilySearch film (DGS) — one agent.
+
+- **Identity:** three signs (see `verifying-genealogy-findings`); two or more candidates → the comparison table.
 
 ## Related skills
 
