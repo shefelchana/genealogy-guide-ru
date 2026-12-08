@@ -158,6 +158,17 @@ More details and limitations — [skills/README.md](../skills/README.md).
 
 **Via Agensi.** The skill pack is also on the Agensi marketplace (new skills reach it with a delay); an agent connected to Agensi loads the right skill by itself, with no files to install: [English edition](https://www.agensi.io/skills/jewish-genealogy-toolkit-english-russian-empire-ussr) (subscription with updates) or [one-time](https://www.agensi.io/skills/jewish-genealogy-toolkit-one-time-russian-empire-ussr); [Russian edition](https://www.agensi.io/skills/genealogy-toolkit-russian-edition-ussr-jewish-roots) (subscription) or [one-time](https://www.agensi.io/skills/genealogy-toolkit-russian-one-time-ussr-jewish-roots). Here on GitHub the skills stay free and open (CC BY 4.0).
 
+## What's new in 0.5.16
+
+New sources (December 2026), added to the Russian catalog for now.
+
+- OpenHeritage "Metrical books & records by place": up to 20 places at once, by decade, which metrical books, confession lists, revisions and censuses survive and where.
+- Kyiv: TsDIAK fond 2225 "Green slips" (gendarme surveillance cards 1829–1917, inventory on Commons) and the Kyiv City Archive fond 18 (student files of the Kyiv Polytechnic Institute 1899–1919).
+- archival.name: eight new collections of 2–4 December, the `ns=` parameter for new records, searching inside a collection.
+- Yad Vashem: searching by place, telling same-name places apart, a control surname for every zero.
+- DNA: AtlasDNA, MyHeritage digest e-mails when the match page is closed, FamilyTreeDNA shared trees, no segment comparison in free 23andMe.
+- Moscow after 1936: post-war phone books are only in the RNB, RSL and SHPL catalogues.
+
 ## What's new in 0.5.15
 
 Two decisions from the skills review of 8 December 2026; examples anonymised.
