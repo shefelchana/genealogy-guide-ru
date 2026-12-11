@@ -3,8 +3,13 @@
 > Every change to the guide by date, newest first, taken from the repository's commit history. The page is rebuilt automatically with the site. A summary by version is in "What's new" on the [main page](README.md). Commit messages are in the language of the change (Russian or English).
 
 
+## 11 December 2026
+
+- 0.5.17: уроки 11.12 — спорная фамилия по числу выносных, возраст «по последней ревизии», братья и сёстры как ограничение, Ложный ноль 47–51, правила процесса ([af79723](https://github.com/shefelchana/genealogy-guide-ru/commit/af79723))
+
 ## 8 December 2026
 
+- Обновления: запись о версии 0.5.16; статические страницы и sitemap пересобраны ([a66ddc8](https://github.com/shefelchana/genealogy-guide-ru/commit/a66ddc8))
 - 0.5.16: Новые источники (декабрь 2026) ([f71bdaa](https://github.com/shefelchana/genealogy-guide-ru/commit/f71bdaa))
 - Обновления: запись о версии 0.5.15; статические страницы и sitemap пересобраны ([cffc041](https://github.com/shefelchana/genealogy-guide-ru/commit/cffc041))
 - 0.5.15: навык bessarabian-jewish-records, чек-лист координатора ([82fe3a7](https://github.com/shefelchana/genealogy-guide-ru/commit/82fe3a7))
