@@ -198,3 +198,7 @@ See also the skills: `organizing-genealogy-research` (course of work when there 
 - **One limits table** for all roles (roles only refer to it): light-mode task ≤ 80 calls / 60 min; continuous archive reading ≤ 250 / 60 min per visit; databases ≤ 150 / 45 min; plan ≤ 40; criteria ≤ 20; admission ≤ 15; verdict, audit or overview ≤ 120 / 30 min; scribe ≤ 80.
 
 - **Give the agent type the tools the task needs** (browser, page scripting for tile downloads and full exports): without a scripting tool one agent spent ~290 calls reading a database page by page.
+
+## Lessons of 12–13.12.2026
+- **Tab hygiene for browser agents.** Each agent opens a new tab and navigates only with that tab's id. A `navigate` without a tab id can load into the researcher's anchor or status tab and wipe it.
+- **Questions to relatives before findings** (see `verifying-genealogy-findings`): a letter that carries both gives no independent confirmation.

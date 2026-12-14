@@ -79,6 +79,7 @@ For a large family book follow the 10 steps (Maegan Kasteler, FamilySearch blog,
 ## Step 6. Living people and heavy topics
 
 - About **living** people — only with their consent. In a text for a wide circle replace the names of the living with "cousin N.". Before publication show the text to the people it is about.
+- **Ask questions before showing findings.** If a relative gets your questions and the found document in one letter, their "yes, that's her" is not independent confirmation (it stays 🟡). Send the questions first; show the finding after they answer.
 - **Delicate** matters — DNA surprises, adoption, children born out of wedlock, criminal records, repressions, denunciations, illnesses — write only after discussing with the user who the text is for and who may be hurt. Do not reveal unexpected paternity without consent.
 - Write about the dead and about heavy finds calmly, without melodrama and without invented details of the death. Judge ancestors in the context of their era.
 

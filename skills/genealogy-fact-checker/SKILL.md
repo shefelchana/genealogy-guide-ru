@@ -129,6 +129,8 @@ One missing: 🟡. The scale (🟢🟡⚪🔴, 💭 guess below ⚪) is the guid
 
 - **"The only one left"** without "of the indexed / of the households read" — flag it.
 
+- **GEDCOM qualifiers (12–13.12.2026):** `AFT`/`BEF`/`ABT` before a year are bounds or estimates, not the event year; check any script output that turns them into death years. A death date inferred only from naming after the deceased is 💭 and cannot be used to test the naming custom (circular).
+
 ## Related skills
 
 `verifying-genealogy-findings` (hierarchy of sources, negative conclusion, Beider–Morse index), `tracing-revision-records` (column header, bridges), `reading-archive-scans` (opening a frame yourself), `surname-variants-cyrillic-cursive` (same-hand comparison), `building-evidence-matrix` (when documents disagree), `checking-dna-against-tree` and `dna-matches-endogamy` (DNA arguments), `orchestrating-genealogy-agents` (the round). Other roles: `genealogist-historian`, `archive-researcher`, `open-sources-researcher`, `genealogy-supervisor`.

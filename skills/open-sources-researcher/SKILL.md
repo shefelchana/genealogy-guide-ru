@@ -116,6 +116,10 @@ The outcome for each site or database is one of six statuses: **found** · **not
 
 - **Identity:** three signs (see `verifying-genealogy-findings`); two or more candidates → the comparison table.
 
+## Lessons of 12–13.12.2026
+- **Subscription masks.** Without a paid plan, tree search results on the big platforms show names and tree owners but mask dates, places and relatives. Use them only to pick candidate trees; never record masked results as data or as a zero.
+- **Archive-site reference files** (name indexes as .docx/.doc behind a bot check): the researcher passes the check, you read the page text; no download, no bypass.
+
 ## Related skills
 
 `verifying-genealogy-findings`, `surname-variants-cyrillic-cursive`, `searching-jewishgen`, `searching-familysearch-films`, `searching-yandex-archives`, `searching-nli-jewish-press`, `searching-archival-name`, `searching-pogrom-records`, `soviet-era-records`, `researching-holocaust-fates-ukraine`, `tracing-emigrants-to-origin`, `using-community-surname-indexes`, `orchestrating-genealogy-agents`. Other roles: `genealogist-historian`, `archive-researcher`, `genealogy-fact-checker`, `genealogy-supervisor`.

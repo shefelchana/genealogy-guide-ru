@@ -51,6 +51,10 @@ The document was photographed on microfilm and is on FamilySearch (metrical book
 - **Full resolution for a disputed letter.** The viewer screenshot gives ~15 px per letter; the DeepZoom tiles at the top (largest) level give ~40–45 px. Fetch only the tiles that cover the line you need (within the ~100-frames-per-session limit), stitch them, and compare the disputed letter with the same letter by the same hand on the same spread. One surname read from a screenshot as «…нбергъ» was «…збаркъ» at full resolution.
 - In the finding write "What helped: top-level DeepZoom tiles" so the technique can be reused.
 
+## Lessons of 12–13.12.2026
+- **Images by place + event filter.** Civil-registry (ZAGS) fonds filmed after 2021 are often absent from the Catalog but appear in Images search by place with the Birth / Marriage / Death filter; the Volume column shows the archive's fond-opis-file. Record that reference — it is the citation.
+- **Act number → frame by halving.** With an act number from an index, read the printed act numbers on 3–5 frames and halve the gap instead of paging; then read the act itself (two index hits for the same surname and a rare given name turned out to be different families).
+
 ## Pitfalls
 - Index ≠ document: dates in the index may be shifted (Old/New Style), fields mixed up.
 - A registration note instead of a surname: «Рашковскій мещ.» [“Rashkovsky meshch.”] = a meshchanin (townsman) of the shtetl of Rashkov.

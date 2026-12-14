@@ -99,6 +99,9 @@ The **user** sends the letter: you prepare the text.
 
 Do not name a specific degree of relationship or common ancestor until it is confirmed by a document. Do not invent prices and features of services beyond `references/services.md`: say they need to be checked on the site.
 
+## Lessons of 12–13.12.2026
+- Under endogamy a match's list of surnames from *their* matches says little: without segment positions it is not evidence for your line. Ask for start–end positions and test triangulation (`dna-matches-across-platforms`).
+
 ## Related skills
 
 `dna-matches-across-platforms`: if the test is on several sites or the origin is mixed; `verifying-genealogy-findings`: testing a hypothesis with documents; `tracing-emigrants-to-origin`: if the match is from an emigrant branch.

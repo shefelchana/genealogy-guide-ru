@@ -118,6 +118,11 @@ Captions on Commons are sometimes wrong: a wrong reference, different content, a
 ## Lessons of 05.12–06.12.2026
 - **Early-1920s city ZAGS books:** a child can appear twice, in two city sub-departments with different dates and addresses; a death act can carry the wrong sex or name (check age at death against the birth date, and address + father's patronymic + trade); index numbers are per sub-department, and an index note «кн N» may not be the storage unit — identify the book by the act numbers on its pages; the 1920–22 forms have no field for the parents' birthplace or registration. More in `soviet-era-records`.
 
+## Lessons of 12–13.12.2026
+- **Control frames before reading.** A file catalogued as "restored records 1899–1921" was copies of the current 1921 register; check about every 20th frame first. Three partial passes over one fond are one source with incomplete coverage, not three zeros — the "five zeros" stop rule does not apply to them.
+- **Reference files on the archive's own site.** Regional archives post name indexes (alphabetical birth/marriage books, ZAGS catalogues) as .docx/.doc behind a bot check. The researcher passes the check in their own browser; the agent reads the text in the opened page — no download, no bypass. A ZAGS catalogue can show that a city's civil registers start only in 1920, with "restored" entries for earlier years: check it before searching a 1919 birth.
+- **Before searching by place, grep the project** for old corrections such as "no such place" or 🔴 on that place.
+
 ## Pace and limits
 
 - Commons and Wikisource work without login and without CAPTCHA; the limits are on frequency. At most **two workers on Commons at once** (a third brings 429 on the image host), a pause between requests, and each worker writes in its log the frame where it stopped, so it can continue after a 429 pause instead of starting over.

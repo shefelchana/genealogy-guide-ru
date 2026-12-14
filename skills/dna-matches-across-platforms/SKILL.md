@@ -104,6 +104,10 @@ Template — `assets/journal.md`. For each site: what was exported (how many, wh
 - **Chromosome painting can assign a segment to a side** when one parent's ancestry is distinct: if Ashkenazi ancestry comes from one side only, the Ashkenazi copy of a segment is from that parent and the opposite copy of the same segment is from the other. This can place an unexplained minor component on one side. Beware phasing switches at segment edges.
 - **"Sephardic" for an Ashkenazi quarter** in some calculators is often a model artifact: compare the fit/distance of models with and without that component; if the model without it fits almost as well, there is no Sephardic signal. Do not rewrite family history from a percentage.
 
+## Lessons of 12–13.12.2026
+- **A match's letter → your own exports.** When a match names a relative ("my second cousin X shares 11 cM with me on chromosome 9"), search X in your own match lists (GEDmatch One-to-Many and the others). If you match X too, with a similar longest segment, test triangulation by positions (One-to-One).
+- **Surnames from the match's own matches are not evidence** for your line while they come without positions. Ask the match for start and end positions; explain that Ancestry shows no positions and MyHeritage shows them in the chromosome browser.
+
 ## Related skills
 
 `checking-dna-against-tree` (ethnicity shares against the tree), the guide's DNA section, § 6a (calibration, haplogroups); `y-and-mtdna-lineage-testing` (Y-DNA and mtDNA); `dna-matches-endogamy` (thresholds and clusters under endogamy); `verifying-genealogy-findings` (checking with documents); `soviet-era-records` and `searching-familysearch-films` (the village's metrical books for checking).

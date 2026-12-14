@@ -143,6 +143,10 @@ The outcome for each file is one of six statuses: **found** · **not found, with
 
 - **Identity:** three signs (see `verifying-genealogy-findings`); two or more candidates → the comparison table, not «the best one».
 
+## Lessons of 12–13.12.2026
+- **Archive-site name indexes** (.docx/.doc alphabetical books, ZAGS catalogues) sit behind a bot check: the researcher passes it in their browser, you read the text in the page; no download, no bypass. Check the ZAGS catalogue for the first year of a city's registers before searching an earlier birth.
+- **Act number → frame by halving** (3–5 frames), then read the act; **control frames (~every 20th) before reading** a file whose catalogue title may not match its content. Details in `reading-archive-scans` and `ukrainian-archives-on-commons`.
+
 ## Related skills
 
 `reading-archive-scans`, `tracing-revision-records`, `ukrainian-archives-on-commons`, `searching-familysearch-films`, `soviet-era-records`, `surname-variants-cyrillic-cursive`, `reading-hebrew-yiddish-sources`, `verifying-genealogy-findings`, `orchestrating-genealogy-agents`. Narrow helpers the coordinator may launch instead: the `archive-mechanic` and `archive-transcriber` agents. Other roles: `genealogist-historian`, `open-sources-researcher`, `genealogy-fact-checker`, `genealogy-supervisor`.

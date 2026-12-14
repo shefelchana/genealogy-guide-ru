@@ -287,3 +287,7 @@ The certifying inscription of a file says **how many sheets are bound in it**. I
 - **Native resolution for a conclusion:** a reading a conclusion rests on comes from the embedded PDF JPEG or a scan ≥ 1920 px; the crop includes the deciding cells (the row with its column heads, not just the name). A 🟡 set from a reduced preview goes on a list for re-reading at full resolution.
 
 - **Commons previews:** 1280, 1920 and 3840 px all answer (checked 08.12.2026); other widths may give HTTP 400. A reading a conclusion rests on — ≥ 1920 px or the embedded JPEG; the evidential crop — 3840 px or the embedded JPEG.
+
+## Lessons of 12–13.12.2026
+- **Index number → act → binary search on frames.** With an act number from an index, open a frame in the middle, read the printed act number, halve the interval; 3–5 frames usually reach the act. Always read the act: two index "hits" (same surname, rare given name) proved to be different families by the parents' names.
+- **Map the volume with control frames before reading.** Look at roughly every 20th frame first and write down which years and forms are really there: a file catalogued as "restored records 1899–1921" was in fact copies of the current 1921 register.
