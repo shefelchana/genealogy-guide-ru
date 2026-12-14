@@ -49,7 +49,6 @@ Order by region:
 Search every spelling of the surname and given name, including Soviet forms (Khaim → Yefim) and Hebrew ones. Mitzvat Emet: type the beginning of the surname → **choose the suggestion** → «Поиск» ("Search", the button label on the site). After about 5 searches in a row the form silently stops submitting. Do not work around it; try again later, one search per visit. A human handles CAPTCHAs, logins and registration.
 
 - **Before a name search, ask what alphabet this collection uses.** On large aggregators the uploader of each collection sets the script: a Find a Grave cemetery in a Russian town gave zero to Cyrillic and 18 records in Latin letters. Open the cemetery list with no parameters first. Other route traps: [False zero](../../guide/1-поиск-с-ии/09-ложный-ноль.md), sections 56–62; `references/burial-sweep-lessons.md`.
-- **The page title can name what the card body keeps for subscribers** (pomnim.online: `<title>` and `<meta name="description">` named region, town and cemetery). Take only the narrow fields; the country there was wrong [reader's experience, December 2026].
 
 ## Step 3. Second channel: the burial place is a field in documents
 

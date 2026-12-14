@@ -47,24 +47,20 @@ Full versions in Russian: guide section [False zero](../../../guide/1-поиск
 - **A required empty parameter.** One burial site answered "nothing found" to everything unless the address contained an empty `&search=`; with it, a common surname gave 388 burials. If a site finds nothing even for a common name, build the query through the site's form and compare the address with yours.
 - **Zeros you make yourself.** A parser checked for a block by `startsWith('ЗАХОРОНЕНИЕ')`, while the markup said «Захоронение» and CSS made it upper case: six runs of zeros. A loop over seven names failed to build a file path and printed seven tidy zeros. Print in every check loop a sign that the source was opened at all (file length, line count, HTTP code), and check the HTTP code separately from parsing: a 502 without the result block was once read as "0 results".
 
-## 5. Page metadata
-
-pomnim.online shows "place of burial: Russia · open full data" in the card body (subscribers only), while the page `<title>` and `<meta name="description">` named the region, town and cemetery to everyone. Nothing is bypassed: it is what the site serves to search engines. The country in that text was wrong (another country for a city in Russia); region, town and cemetery matched an independent index. Take only the narrow fields.
-
-## 6. The matzevah
+## 5. The matzevah
 
 - **The stone corrected an official form.** In a US Social Security application the family gave the stepfather as the father. The Hebrew line on the stone ("X son of Y") gave the birth father: the children who set it knew who was who.
 - **Kohen status as a test for exclusion.** It passes only from father to son. If your line is proven Kohen, a group of namesakes whose men are shown as non-Kohanim is not yours, however many names coincide. For the reader it was the first feature in the whole project that works for exclusion; surname, patronymic and shtetl only add up.
 - **The trap: whose descendant?** The reader read a Kohen stone and headed a section "the family are Kohanim". Hours later, checking against the tree: the deceased was the son of the patriarch's second wife, linked to the direct line only by a hypothesis. The stone proves the Kohen status of that woman's husband; it reaches your ancestor only if they are the same man, which was the open question. A trait follows the branch it came by, as deep as that branch is proven. And Kohen status on a stone is set by the children: how the family counted itself.
 
-## 7. Derived index: bulk-uploaded lists
+## 6. Derived index: bulk-uploaded lists
 
 Six records looked like six graves. Their numbers ran consecutively (…010, …011 … …027), strictly alphabetical; the cards had 0 photos, no plot, years only, an empty "source" field; the whole cemetery had 0 % photos and 0 % coordinates and was created the same day as the records. This is a transcription of someone's list, uploaded at once: a derived index without a source.
 1. Dates from it are not document-level. The reader used a lower level, except where name + patronymic + birth year was unique.
 2. A transcription means an original exists, with what the index lacks: **plot number**, exact dates, sometimes the applicant. The next step is to look for the list (cemetery office, community, local-history publication), not for more records on the site.
 Any one of the three signs means nothing; all three together mean a bulk upload.
 
-## 8. "No index exists" and its denominator
+## 7. "No index exists" and its denominator
 
 A status beyond "found / not found / could not check": **no index in which the record could be exists**. It closes the direction instead of making you come back, but it needs a denominator. The reader's case for one region:
 
@@ -77,6 +73,6 @@ A status beyond "found / not found / could not check": **no index in which the r
 
 Three rows of four are controls, not searches. Then the bet moves from the stone to living people who may remember the funeral; only the researcher contacts them.
 
-## 9. Small free tip
+## 8. Small free tip
 
 Find a Grave photo addresses: replace `&size=photos250` with `&size=photos2000` for the full-size image, where the vowel points become readable.
