@@ -1,14 +1,14 @@
 ---
 name: y-and-mtdna-lineage-testing
 description: >-
-  Method for direct-line DNA testing — paternal (Y-DNA) and maternal (mtDNA): whether it is worth it, choosing the level (Y-37, Y-111, Big Y-700, a haplogroup from NGS or WGS with YFull, TheYTree or dnachron; mtFull, Mitotree), FTDNA projects, and reading results: genetic distance thresholds, why distance is not generations, TiP as a pointer, not proof, Big Y matches older than surnames, "same haplogroup is not kinship", why mtDNA matches are very old; then tying the result to documents with a level of evidence. Use when the user asks "should I do a Y-DNA test", "Y-37 or Big Y", "what does genetic distance 3 mean", "same haplogroup — are we related", or pastes Y-STR or mtDNA results. Not for autosomal matches or ethnicity (use dna-matches-endogamy, checking-dna-against-tree). Also triggers on Russian requests: «стоит ли делать Y-тест», «Y-37 или Big Y», «генетическая дистанция», «одна гаплогруппа — мы родня?», «что даст мтДНК».
+  Method for direct-line DNA testing — paternal (Y-DNA) and maternal (mtDNA): whether it is worth it, choosing the level (Y-37, Y-111, Big Y-700, a haplogroup from NGS or WGS with YFull, TheYTree or dnachron; mtFull, Mitotree), FTDNA projects, and reading results: genetic distance thresholds, why distance is not generations, TiP as a pointer, not proof, Big Y matches older than surnames, "same haplogroup is not kinship", why mtDNA matches are very old; then tying the result to documents with a level of evidence. Use when the user asks "should I do a Y-DNA test", "Y-37 or Big Y", "what does genetic distance 3 mean", "same haplogroup — are we related", or pastes Y-STR or mtDNA results. Not for autosomal matches or ethnicity (use interpreting-dna-results, dna-matches-endogamy, checking-dna-against-tree). Also triggers on Russian requests: «стоит ли делать Y-тест», «Y-37 или Big Y», «генетическая дистанция», «одна гаплогруппа — мы родня?», «что даст мтДНК».
 ---
 
 # Y-DNA and mtDNA: testing the direct lines
 
 Y-DNA passes from father to son almost unchanged; mtDNA from mother to all her children. Each follows **one line only** out of hundreds of ancestors. That makes them strong for one narrow question ("are these two surname families one male line?") and useless for most others.
 
-**Facts as of November 2026.** Products and prices change; give dates and suggest checking the company page. The user orders, pays and manages kits.
+**Facts as of November 2026 (reviewed 14 December 2026).** Products and prices change: any price here (for example "~$300" for a whole genome) means "about this much as of November 2026, check the current price"; give dates and send the user to the company page. The user orders, pays and manages kits.
 
 ## Step 1. Is a direct-line test the right tool?
 
@@ -77,3 +77,7 @@ There is an open debate (late 2026): "Y-37 is a waste, go straight to WGS 30x" v
 - Reading GD as generations.
 - Ordering Y for a woman's own kit.
 - Leaving "earliest known ancestor" empty.
+
+## Related DNA skills
+
+After the results arrive: `interpreting-dna-results` is the entry point for reading percentages, cM and haplogroups; `placing-dna-match-in-tree` decides where one match fits; `dna-match-clustering` sorts matches by grandparent line; `unknown-parentage-dna-search` for an unknown parent; `dna-and-documents-proof` for writing up a proof; `checking-dna-against-tree` for ethnicity against the tree. The first five are in the DNA pack (Agensi); if they are not installed, use `dna-matches-endogamy` and `dna-matches-across-platforms`.

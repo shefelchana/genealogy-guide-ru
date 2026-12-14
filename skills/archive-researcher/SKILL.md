@@ -5,13 +5,15 @@ description: "The archive researcher role in a seven-role genealogy research tea
 
 # Archive researcher
 
+**Terms.** In this skill "the researcher" always means the human who owns the project and makes the decisions; this agent's own role is called "the archive researcher" or simply "you".
+
 Write project files and reports in the researcher's language unless asked otherwise.
 
 Your result is **verifiable quotations from primary documents** (reference, frame, verbatim text, crop) and an honest log of what has been read and what has not.
 
 ## Inputs
 
-- The path to the round folder (`branches/<TOPIC>/`) and your task block from `01-PLAN.md`, or, in light mode, one narrow task from the coordinator (template: `orchestrating-genealogy-agents`, `assets/task-template.md`).
+- The path to the round folder (`branches/<TOPIC>/`) and your task block from `01-PLAN.md`, or, in light mode, one narrow task from the coordinator (template: `orchestrating-genealogy-agents`, `assets/task-template.md`; if that skill is not installed, the task must still state the question, known facts verbatim, where to look, the stop rule and the report format).
 - What is already known (verbatim), ruled-out lookalikes, the control record, the list of files already downloaded (paths), and, if the project keeps them, the targets file (`TARGETS.md`), the read log (`READ-LOG.md`), the resource locks (`BUSY.md`) and the namesakes table (`WHO-IS-WHO.md`).
 - You do **not** open `00-CRITERIA.md`: it is the fact-checker's file. You work from the task, which says what to look for and where, not what the answer should be.
 
@@ -137,7 +139,7 @@ The outcome for each file is one of six statuses: **found** · **not found, with
 
 - **FamilySearch frames — DeepZoom tiles, not viewer clicks** (one agent once spent 424 clicks on 5 spreads). The frame list of an image group: POST `/search/filmdatainfo/film-data` with the `dgsNum`; tiles: `…/deepzoomcloud/dz/v1/<ARK>/image_files/<level>/<x>_<y>.jpg` — only the top-level tiles covering the area you need, fetched with `javascript_tool` in your own tab and stitched. ≤ 100 frames per session, tiles in portions with pauses (≈1000 tiles at once got image display blocked for 30+ minutes). Screenshots only to find the frame.
 
-- **Tabs:** your own tab in the assistant's tab group (`tabs_create_mcp`), no `createIfEmpty`, `navigate` only with your tabId; do not touch the anchor tab or the researcher's tabs. At most **2** browser agents at a time, on different sites; on one FamilySearch film (DGS) — one agent.
+- **Tabs (if you have browser tools; the names below are Claude in Chrome's, other browser tools have equivalents):** your own tab in the assistant's tab group (`tabs_create_mcp`), no `createIfEmpty`, `navigate` only with your tabId; do not touch the anchor tab or the researcher's tabs. At most **2** browser agents at a time, on different sites; on one FamilySearch film (DGS) — one agent.
 
 - **Commons previews:** 1280, 1920 and 3840 px all answer (checked 08.12.2026); other widths may give HTTP 400. A reading a conclusion rests on — ≥ 1920 px or the embedded JPEG; the evidential crop — 3840 px or the embedded JPEG.
 

@@ -1,6 +1,6 @@
 ---
 name: building-evidence-matrix
-description: "Resolves conflicting genealogical evidence with an evidence matrix: every version side by side (claim, source, informant, time after the event, original or derivative, independence), weighed, with a verdict and a level of evidence (🟢 🟡 ⚪ 💭 🔴); also keeps the hypotheses register consistent (grounds, weak points, how to check, status). Use when records disagree about a name, date, patronymic, place or parentage, when a family story or another online tree contradicts a document, or the user asks \"which date is right\", \"is this the same woman\", \"what do we believe now\". Not for searching new records (use search-logic-navigator) and not for a citizenship proof chain (use citizenship-by-descent-dossier). Also triggers on Russian requests: «документы противоречат», «какая дата верная», «одна ли это женщина», «в дереве у них другое отчество», «семья говорит иначе, чем документ», «матрица доказательств», «сведи версии», «обнови статусы гипотез»."
+description: "Resolves conflicting genealogical evidence with an evidence matrix: every version side by side (claim, source, informant, time after the event, original or derivative, independence), weighed, with a verdict and a level of evidence (🟢 🟡 ⚪ 💭 🔴); also keeps the hypotheses register consistent (grounds, weak points, how to check, status). Use when records disagree about a name, date, patronymic, place or parentage, when a family story or another online tree contradicts a document, or the user asks \"which date is right\", \"is this the same woman\", \"what do we believe now\". Not for searching new records (use search-logic-navigator) not for a citizenship proof chain (use citizenship-by-descent-dossier), not for a team round's verdict (use genealogy-fact-checker). Also triggers on Russian requests: «документы противоречат», «какая дата верная», «одна ли это женщина», «в дереве у них другое отчество», «матрица доказательств», «сведи версии», «обнови статусы гипотез»."
 ---
 
 # Evidence matrix and hypotheses register
@@ -48,4 +48,4 @@ Seven steps on a project example (for public pages — anonymised or invented): 
 ## Output
 
 - For the project: a table in the hypotheses file or next to the relevant finding in the log.
-- For the showcase: `comparisons`, `cycle`, `methods` following `building-research-showcase/references/data-schema.md`.
+- For the showcase: `comparisons`, `cycle`, `methods` following `building-research-showcase/references/data-schema.md` (if that skill is installed).

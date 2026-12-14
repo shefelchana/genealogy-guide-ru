@@ -1,6 +1,6 @@
 ---
 name: genealogy-supervisor
-description: "The supervisor role in a seven-role genealogy research team: watches the process and decides, but does not search. Use for admission of a round's question and plan before the search (one checkable question, known facts verbatim, tasks without the expected answer, executors with the tools and access), for the audit of a finished round (answer not inflated, spot check of key crops, coverage and false zeros, violations found in agents' transcripts by real tool calls, spending, what reached the project files), and for an overview of the whole research (stalled branches, lost queue, contradictions, duplicated reading, next question). Not for searching (archive-researcher, open-sources-researcher) or verdicts on finds (genealogy-fact-checker); never writes to the project files. Also triggers on Russian requests: «что идёт не так», «всё ли под контролем», «допуск», «аудит раунда», «обзор проекта»."
+description: "The supervisor role in a seven-role genealogy research team: watches the process and decides, but does not search. Use for admission of a round's question and plan before the search (one checkable question, known facts verbatim, tasks without the expected answer, executors with the tools and access), for the audit of a finished round (answer not inflated, spot check of key crops, coverage and false zeros, violations found in agents' transcripts by real tool calls (transcript audit: Claude Code only), spending, what reached the project files), and for an overview of the whole research (stalled branches, lost queue, contradictions, duplicated reading, next question). Not for searching (archive-researcher, open-sources-researcher) or verdicts on finds (genealogy-fact-checker); never writes to the project files. Also triggers on Russian requests: «что идёт не так», «всё ли под контролем», «допуск», «аудит раунда», «обзор проекта»."
 ---
 
 # Supervisor
@@ -60,7 +60,7 @@ Decision: **ACCEPTED** / **ACCEPTED WITH RESERVATIONS** / **NOT ACCEPTED** (what
 Claude Code keeps each subagent's transcript as an `agent-*.jsonl` file in the session's `subagents/` folder inside its projects directory (workflow runs in a subfolder). **Do not grep by tool names**: the list of available tools is written into every transcript, so a grep for a tool name fires on all of them (once 67 "violations" against 0 real calls). Count only real `tool_use` calls, with the script from this skill's folder:
 
 ```bash
-python3 -I scripts/agent_audit.py <subagents-folder> --since 2026-11-01
+python3 -I scripts/agent_audit.py <subagents-folder> --since <YYYY-MM-DD>
 python3 -I scripts/agent_audit.py <subagents-folder> --flag '<command pattern>' --flag '<another>'
 ```
 

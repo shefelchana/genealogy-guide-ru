@@ -31,6 +31,17 @@ The process is in `orchestrating-genealogy-agents`. After the archive or open-so
 4. **List for the online tree** (never edit it yourself): a file «tree changes to reconcile, <date>» — person, profile ID (from the GEDCOM), field, «in the tree now» vs «by the documents (entry N)», proposed change, level. Hand it to `online-tree-reconciler`.
 5. **Run the check again**; the report lists what was fixed and what remains (with the reason).
 
+## Example: one entry carried through (invented)
+
+Findings log, entry 212 (coordinator, crop checked): the 1858 revision lists Hersh Kaplan, 40, son of Leib, with wife Rivka, 35, family No. 31.
+
+| File | Before | After |
+|---|---|---|
+| `HYPOTHESES.md`, H-7 heading and table row | «H-7 Hersh is a son of Leib — ⚪ not tested» | «H-7 … — 🟡 prelim. (entry 212; fact-check pending)» in both places |
+| `PERSONS.md`, Hersh Kaplan | «born c. 1818?» | old line kept + «➕ 14.12.2026 (entry 212): 40 in 1858 → born c. 1818; father Leib; wife Rivka, 35» |
+| `WHO-IS-WHO.md` | — | «Hersh Kaplan b. c. 1818, father Leib, family 31 ≠ Hersh Kaplan b. c. 1830, father Moshe (entry 198): different father» |
+| `CONTINUE-FROM-HERE.md` | «up to entry 211» | «up to entry 212; waiting for the fact-check of H-7» |
+
 ## Wording rules (check them every time)
 - Never «not ours», «someone else's branch», «does not belong to our line» → «⚪ no link found». A branch is not called foreign without a document.
 - «The only one left» only with coverage: «the only one among the indexed / among the households read».

@@ -23,14 +23,7 @@ description: "Runs the working cycle of an ongoing family-history project and ke
 4. Tell the user briefly: what we are looking for, what we rely on, by what method.
 
 ## The task for the agent (verifiable)
-- Put the **already known** into the task verbatim, with a list of **ruled-out lookalikes**; attach `WHO-IS-WHO.md`.
-- **Do not let the agent read large logs whole** — only excerpts relevant to the question. A long log eats the agent's budget, and what is needed in it is a few lines.
-- Give a **control record** — one that certainly exists, to check the reading.
-- Require: "write only what you see"; for each hit — frame/folio + quotation + crop; mark what is uncertain; a **coverage log**; an honest "not found".
-- A separate folder for each agent's files.
-- "**Do not launch other agents.** If the volume is too large, return a plan and stop".
-- **One site — one executor**; set the pace explicitly; on a captcha — stop, click nothing.
-- Captchas, passwords, sending messages and payments are done only by the human.
+The full task template and the rules for briefing an agent are in `orchestrating-genealogy-agents` (`assets/task-template.md`). The minimum if that skill is not installed: the already known facts verbatim plus the ruled-out lookalikes (attach `WHO-IS-WHO.md`), only the relevant excerpts of large logs, a control record, "write only what you see" with frame + quotation + crop and a coverage log, "do not launch other agents", one site — one executor, and captchas, passwords, messages and payments stay with the human.
 
 ## Receiving the report
 1. **Check each find against the frame yourself** (agents see what they expect).

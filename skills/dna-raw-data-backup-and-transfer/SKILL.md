@@ -1,7 +1,7 @@
 ---
 name: dna-raw-data-backup-and-transfer
 description: >-
-  Works with raw DNA files from consumer tests: where to download them at each company; reading the file header (company, chip or WGS, version, date, no-calls); which file each site still accepts in late 2026 (a dated "from → to" matrix: MyHeritage closed uploads in 2025; new Ancestry, FTDNA NGS and WGS files are often refused); upload the original, not an imputed file; privacy settings; a backup routine before a bankruptcy, upgrade or account deletion. Use when the user asks "how do I download my DNA file", "why won't my file upload", "upload my DNA to GEDmatch", "transfer my data from MyHeritage", "my matches changed after the upgrade". Not for interpreting matches (use dna-matches-endogamy) or choosing a test (use choosing-dna-test-by-country-and-goal). Also triggers on Russian requests: «как скачать сырые данные», «файл не загружается», «куда ещё загрузить тест», «перенос на GEDmatch», «перенести данные с MyHeritage», «резервная копия ДНК».
+  Works with raw DNA files from consumer tests: where to download them at each company; reading the file header (company, chip or WGS, version, date, no-calls); which file each site still accepts in late 2026 (a dated "from → to" matrix: MyHeritage closed uploads in 2025; new Ancestry, FTDNA NGS and WGS files are often refused); upload the original, not an imputed file; privacy settings; a backup routine before a bankruptcy, upgrade or account deletion. Use when the user asks "how do I download my DNA file", "why won't my file upload", "upload my DNA to GEDmatch", "transfer my data from MyHeritage", "my matches changed after the upgrade". Not for interpreting results (use interpreting-dna-results or dna-matches-endogamy) or choosing a test (use choosing-dna-test-by-country-and-goal). Also triggers on Russian requests: «как скачать сырые данные», «файл не загружается», «куда ещё загрузить тест», «перенос на GEDmatch», «перенести данные с MyHeritage», «резервная копия ДНК».
 ---
 
 # Raw DNA files: download, check, back up, transfer
@@ -43,7 +43,7 @@ Write these five facts into the project log next to the file name. Most "the sit
 
 ## Step 4. Choose where to transfer (dated matrix)
 
-Short version for November 2026:
+Short version for November 2026 (matrix last reviewed 14 December 2026; upload rules and upgrade prices change, so check each site's help page before relying on a cell):
 
 | File ↓ / site → | GEDmatch | FamilyTreeDNA | MyHeritage | Genotek |
 |---|---|---|---|---|
@@ -60,7 +60,7 @@ Short version for November 2026:
 Rules that follow from it:
 1. **MyHeritage accepts no uploads at all** since mid-2025. Pre-2025 articles that say "upload to MyHeritage for free" are out of date.
 2. **When a company changes its own format, other sites may refuse the new file for months.** If the user has an older file of the same test, transfer the older one.
-3. **FamilyTreeDNA:** uploaded files get free matches and the Matrix only; the chromosome browser and ethnicity need a $29 upgrade (the $19 unlock ended on 18 August 2026).
+3. **FamilyTreeDNA:** uploaded files get free matches and the Matrix only; the chromosome browser and ethnicity need a $29 upgrade as of November 2026, check the current price (the $19 unlock ended on 18 August 2026).
 4. **GEDmatch:** one file — one kit; the file cannot be downloaded back. Upload autosomal files only.
 5. The 2026 expert advice is: **test where you want matches.** Transfers are now a bonus, not a plan.
 
@@ -98,3 +98,7 @@ Deleting a 23andMe account is **irreversible** and deletes profiles managed from
 ## Output
 
 A short table for the user: kit, company, file version (from the header), where it is uploaded, privacy setting chosen, date of the last backup. Plus one line: what to do next and why.
+
+## Related DNA skills
+
+After the results arrive: `interpreting-dna-results` is the entry point for reading percentages, cM and haplogroups; `placing-dna-match-in-tree` decides where one match fits; `dna-match-clustering` sorts matches by grandparent line; `unknown-parentage-dna-search` for an unknown parent; `dna-and-documents-proof` for writing up a proof; `checking-dna-against-tree` for ethnicity against the tree. The first five are in the DNA pack (Agensi); if they are not installed, use `dna-matches-endogamy` and `dna-matches-across-platforms`.

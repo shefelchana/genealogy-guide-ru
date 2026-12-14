@@ -110,4 +110,4 @@ Template — `assets/journal.md`. For each site: what was exported (how many, wh
 
 ## Related skills
 
-`checking-dna-against-tree` (ethnicity shares against the tree), the guide's DNA section, § 6a (calibration, haplogroups); `y-and-mtdna-lineage-testing` (Y-DNA and mtDNA); `dna-matches-endogamy` (thresholds and clusters under endogamy); `verifying-genealogy-findings` (checking with documents); `soviet-era-records` and `searching-familysearch-films` (the village's metrical books for checking).
+`interpreting-dna-results` (entry point for reading results), `placing-dna-match-in-tree` (where one match fits), `dna-match-clustering` (Leeds method and cluster tools) — these three are in the DNA pack (Agensi); `checking-dna-against-tree` (ethnicity shares against the tree), the guide's DNA section, § 6a (calibration, haplogroups); `y-and-mtdna-lineage-testing` (Y-DNA and mtDNA); `dna-matches-endogamy` (thresholds and clusters under endogamy); `verifying-genealogy-findings` (checking with documents); `soviet-era-records` and `searching-familysearch-films` (the village's metrical books for checking).

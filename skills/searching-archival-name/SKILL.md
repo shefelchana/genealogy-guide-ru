@@ -29,7 +29,7 @@ New collections keep appearing and counts change from day to day (the same query
 
 1. **Check coverage first.** The page "Record books by place" (`archival.name/books/`) lists all books and files on the site by gubernia, oblast, archive and record type, with links to scans. If your place is not covered, a zero by surname means nothing.
 2. **Free sign-in.** Without it you see short rows; after signing in (free; the person signs in, not the agent) you see the full record text and the scan link.
-3. **Quotas.**
+3. **Quotas** (as of November 2026, verify: the author changes them, so treat every number below as "as of the date shown" and check the site's About or account page).
    - **Without sign-in: about 9 searches a day.** On the tenth the site says «Лимит поисков на сегодня исчерпан» ("today's search limit is used up"; reader's measurement, 18 November 2026). Plan the searches before the first one, the control query included; this is also the main reason to sign in.
    - **Signed-in account** (tested 20 November 2026): **4,000 records a day** (reset at **00:00 UTC**), **8,000 rows an hour**; also searches 10,000 a day, rows 25,000 a day, openings 1,500 a day. The counter counts **rows delivered**, so wide queries burn the limit.
    - **There is no paid plan.** For a higher limit the person writes to the author (address on the About page). Do not work around the limit (second account, other cookies, other IP).

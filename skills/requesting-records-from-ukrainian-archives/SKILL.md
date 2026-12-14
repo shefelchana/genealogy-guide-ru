@@ -118,13 +118,13 @@ Fires, evacuation and war losses destroyed whole fonds (in one archive a 2003 fi
 | No. | Reference (archive, fond-opys-sprava, sheets) | Title verbatim from the inventory | Years | What is needed (whole / sheets / question) | Which question it answers | Priority 1–3 | Where the reference comes from | Checked online (where, date) |
 |---|---|---|---|---|---|---|---|---|
 
-Priority: 1 decides kinship; 2 refines; 3 background. Estimate the size (sheets × 2 sides) and the cost from the price list before the person decides. Mark items removed because they turned out to be online.
+Priority: 1 decides kinship; 2 refines; 3 background. Estimate the size (sheets × 2 sides) and the cost from the price list before the person decides; write the cost as "as of <price-list date>, verify with the archive". Mark items removed because they turned out to be online.
 
 ## 9. Worked example (invented family)
 
 The Levitan family: a district court file of 1879 on an inheritance (9 sheets) and a notary's file of 1886 on a mortgage of the family's house, both from published inventories of an oblast archive; a revision of 1858 that may hold the family.
 1. Inspector, Commons (names and full text), FamilySearch Images by place and file number, the archive's digitised list → none of the three online (dates written).
-2. Case list: the court file — priority 1 (names the heirs), whole file, about 18 sides × 4.44 ≈ 80 UAH; the notary's file — priority 2, whole file, size unknown; the 1858 revision — priority 1, but the treasury chamber fond burned: item 0 asks whether the file survives before any search.
+2. Case list: the court file — priority 1 (names the heirs), whole file, about 18 sides × 4.44 ≈ 80 UAH (price list as of November 2026, verify); the notary's file — priority 2, whole file, size unknown; the 1858 revision — priority 1, but the treasury chamber fond burned: item 0 asks whether the file survives before any search.
 3. The letter: item 0 (condition of the revision fond), item 1, item 2 "price separately"; "no search needed"; copies spec; cost and payment details before work; registration number.
 4. The person reads the draft, decides and sends it. The AI records "draft prepared, not sent" in the log.
 

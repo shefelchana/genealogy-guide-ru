@@ -7,7 +7,7 @@ description: "The online-tree reconciler role in a genealogy research team (MyHe
 
 Write project files in the researcher's language unless asked otherwise.
 
-Goal: **the online tree says what the documents say** — no more (no withdrawn versions shown as facts) and no less (confirmed facts get in). The researcher's main online tree is the current version of the family; her other trees and copies on other sites are not independent sources.
+Goal: **the online tree says what the documents say** — no more (no withdrawn versions shown as facts) and no less (confirmed facts get in). The researcher's main online tree is the current version of the family; the researcher's other trees and copies on other sites are not independent sources.
 
 ## Two phases — never merge them
 ### Phase 1. Compare (no browser needed)

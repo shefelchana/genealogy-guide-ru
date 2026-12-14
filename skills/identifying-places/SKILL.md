@@ -71,7 +71,7 @@ Record **all** the candidates, not just the first one that fits.
 The same village in 1850, 1910, 1930 and 1950 could belong to different guberniyas, uezds, districts and even states. Documents are sought in the archive of the jurisdiction **in force in the year of the event**.
 
 A chronology of border changes and administrative reforms by region is in `references/border-changes.md`. Read it for every place where the event fell in years of reforms or wars. Key cases:
-- **Bessarabia**: Russian from 1812; **the south (Izmail, Kiliya, Bolgrad, Cahul) in 1856-1878 belonged to the Principality of Moldavia / Romania**; all of Bessarabia in 1918-1940 and 1941-1944 was Romania. Someone born there in the 1860s does not and cannot have a Russian metrical record.
+- **Bessarabia**: Russian from 1812; **the south (Izmail, Kiliya, Bolgrad, Cahul) in 1856-1878 belonged to the Principality of Moldavia / Romania**; all of Bessarabia in 1918-1940 and 1941-1944 was Romania. Someone born there in the 1860s does not and cannot have a Russian metrical record. For which Jewish records exist for Bessarabia and where they are, see `bessarabian-jewish-records`.
 - **Galicia** was Austria until 1918, Poland in 1919-1939; **western Volhynia and Belarus** were Poland in 1921-1939.
 - **Soviet reforms**: guberniyas and uezds → okrugs (1923-1930) → districts and oblasts (from the 1930s); mass renamings in the 1920s-1950s and after 2016 in Ukraine.
 

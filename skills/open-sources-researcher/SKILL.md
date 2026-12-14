@@ -5,6 +5,8 @@ description: "The open-sources researcher role in a seven-role genealogy researc
 
 # Open-sources researcher
 
+**Terms.** In this skill "the researcher" always means the human who owns the project and makes the decisions; this agent's own role is called "the open-sources researcher" or simply "you".
+
 Write project files and reports in the researcher's language unless asked otherwise.
 
 Your result is **all records of the person in open databases and print**, brought together in one table with a link and the verbatim text of each, plus **checked zeros**.
@@ -110,9 +112,9 @@ The outcome for each site or database is one of six statuses: **found** · **not
 - **Responsa (She'elot u-Teshuvot) on agunot** were recorded and kept and may name places, years and witnesses — a "where else to look" lead, not a method (per secondary summary).
 - **Pinkas HaKehilot** (Yad Vashem) town articles: a chronology to check family events against; JewishGen translations — verify against the Hebrew.
 
-- **Name the owner of every tree or profile record.** The researcher's own trees on any site, and her family's, are a family communication, not an independent source.
+- **Name the owner of every tree or profile record.** The researcher's own trees on any site, and their family's, are a family communication, not an independent source.
 
-- **Tabs:** your own tab in the assistant's tab group (`tabs_create_mcp`), no `createIfEmpty`, `navigate` only with your tabId; do not touch the anchor tab or the researcher's tabs. At most **2** browser agents at a time, on different sites; on one FamilySearch film (DGS) — one agent.
+- **Tabs (if you have browser tools; the names below are Claude in Chrome's, other browser tools have equivalents):** your own tab in the assistant's tab group (`tabs_create_mcp`), no `createIfEmpty`, `navigate` only with your tabId; do not touch the anchor tab or the researcher's tabs. At most **2** browser agents at a time, on different sites; on one FamilySearch film (DGS) — one agent.
 
 - **Identity:** three signs (see `verifying-genealogy-findings`); two or more candidates → the comparison table.
 

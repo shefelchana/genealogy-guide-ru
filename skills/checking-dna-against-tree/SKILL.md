@@ -1,6 +1,6 @@
 ---
 name: checking-dna-against-tree
-description: "Checks an autosomal ethnicity estimate against what the documented tree predicts: computes the expected share of each component from the ancestors' documented origins with the usual spread (grandparent ≈ 25 % ± 3–4), tests an origin legend with a second \"if the legend is true\" expectation, and writes a cautious verdict with a level of evidence (panels overlap, shares under 2–5 % are noise, components are panels, not peoples). A bundled script does the arithmetic. Use when the user shares ethnicity percentages and asks whether they fit the family, wants to test \"great-grandmother was Polish / German / Jewish\". Not for matches, cM or endogamy (use dna-matches-endogamy, dna-matches-across-platforms). Also triggers on Russian requests: «сходится ли этнический состав с деревом», «проверь легенду по ДНК», «откуда у меня 5 % финнов», «сколько должно быть еврейского, если дед еврей», «раздел ДНК для витрины»."
+description: "Checks an autosomal ethnicity estimate against what the documented tree predicts: computes the expected share of each component from the ancestors' documented origins with the usual spread (grandparent ≈ 25 % ± 3–4), tests an origin legend with a second \"if the legend is true\" expectation, and writes a cautious verdict with a level of evidence (panels overlap, shares under 2–5 % are noise, components are panels, not peoples). A bundled script does the arithmetic. Use when the user shares ethnicity percentages and asks whether they fit the family, wants to test \"great-grandmother was Polish / German / Jewish\". General entry point: interpreting-dna-results; this skill does the expected-share arithmetic. Not for matches or cM (use placing-dna-match-in-tree, dna-matches-endogamy). Also triggers on Russian requests: «сходится ли этнический состав с деревом», «проверь легенду по ДНК», «откуда у меня 5 % финнов», «сколько должно быть еврейского, если дед еврей», «раздел ДНК для витрины»."
 ---
 
 # Ethnicity estimate against the tree
@@ -42,6 +42,10 @@ More: the "Tracing Your Ancestors" guide, section "DNA", 6a.
 
 ## 5. Output
 
-For the showcase — the `dna` key (schema: `building-research-showcase/references/data-schema.md`): `caption` (who tested, company, date), `bars` with `value`, `expected`, `sd`, `alt`, and a `verdict`: question → expectation → observation → conclusion with a level → caveat → which document would decide.
+For the showcase — the `dna` key (schema: `building-research-showcase/references/data-schema.md`, if that skill is installed): `caption` (who tested, company, date), `bars` with `value`, `expected`, `sd`, `alt`, and a `verdict`: question → expectation → observation → conclusion with a level → caveat → which document would decide.
 
 For the project — a line in the legends register: legend, how it was checked, result, new status. Do not delete a legend; change its status with a note.
+
+## Related DNA skills
+
+`interpreting-dna-results` is the entry point for DNA results in general (ethnicity, cM, haplogroups) and hands ethnicity-against-tree questions here; `placing-dna-match-in-tree` and `dna-match-clustering` for matches; `y-and-mtdna-lineage-testing` for direct lines. The first three are in the DNA pack (Agensi); if they are not installed, use `dna-matches-endogamy` and `dna-matches-across-platforms` for matches.

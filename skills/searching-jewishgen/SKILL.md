@@ -8,7 +8,7 @@ description: >-
 
 ## Access
 - Registration is free; without logging in the search partly works, but detailed records open only under an account.
-- The databases are split by region (Ukraine, Romania — this includes Bessarabia, Lithuania, Belarus…) and by topic (JOWBR — cemeteries, Holocaust, KehilaLinks, Communities/Gazetteer).
+- The databases are split by region (Ukraine, Romania — this includes Bessarabia, Lithuania, Belarus…) and by topic (JOWBR — cemeteries, Holocaust, KehilaLinks, Communities/Gazetteer). For Bessarabia, the full map of record types beyond JewishGen (National Archive of Moldova, Romanian civil registry for the south in 1856–1878, FamilySearch films) is in `bessarabian-jewish-records`.
 
 ## How to search
 1. **Surname — phonetic** (Daitch-Mokotoff) for the first pass; then **exact** to cut out noise.

@@ -34,7 +34,26 @@ For the deepest proven line: step by step from the earliest ancestor to the rese
 python3 scripts/render_tree.py tree.json tree.html   # page, light and dark theme
 python3 scripts/render_tree.py tree.json tree.svg    # plain SVG for print or a document
 ```
-The `tree.json` format is at the top of the script (the same keys as the showcase: `lines`, `pedigree`, `ladder`). For the map use the showcase (`building-research-showcase`): places and routes are drawn there together with the other sections.
+The `tree.json` format is at the top of the script (the same keys as the showcase: `lines`, `pedigree`, `ladder`). A minimal invented example, three generations:
+
+```json
+{
+  "lines": [{"id": "a", "name": "Kaplan"}, {"id": "b", "name": "Rosen"}],
+  "pedigree": {"generations": [
+    [{"name": "Researcher", "sub": "", "line": "a"}],
+    [{"name": "Naum (Nokhem)", "sub": "KAPLAN · 1921–1990", "line": "a", "level": "🟢"},
+     {"name": "Sofia", "sub": "ROSEN · 1925–2001", "line": "b", "level": "🟢"}],
+    [{"name": "Hersh", "sub": "KAPLAN · c. 1890–1942", "line": "a", "level": "🟡"},
+     null,
+     {"name": "Moshe 💭", "sub": "ROSEN · ?", "line": "b"},
+     {"name": "Rivka", "sub": "maiden name ? · 1899–?", "line": "b", "level": "🟢"}]
+  ]},
+  "ladder": {"title": "Kaplan line", "steps": [
+    {"name": "Hersh Kaplan, c. 1890", "note": "1926 family card, Vinnytsia", "level": "🟡"},
+    {"name": "Naum Kaplan, 1921", "note": "birth record 1921, act 54", "level": "🟢"}
+  ]}
+}
+``` For the map use the showcase (`building-research-showcase`): places and routes are drawn there together with the other sections.
 
 ## 5. Check
 

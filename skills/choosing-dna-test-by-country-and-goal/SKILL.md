@@ -1,7 +1,7 @@
 ---
 name: choosing-dna-test-by-country-and-goal
 description: >-
-  Helps decide which genealogical DNA test to buy and from which company, before any results exist — by country (Russia, Israel, Ukraine, Belarus, EU, USA), goal (relatives in the former USSR, the Jewish line, US cousins, paternal or maternal line, an ethnic legend) and budget. Covers who sells where as of November 2026 (MyHeritage and Ancestry not in Russia or Israel; FamilyTreeDNA in Israel; Russian law 43-FZ from 1.09.2026 on genetic data abroad), "test where you want matches", whom to test first, consent, prices and waiting times. Use when the user asks "which DNA test should I buy", "MyHeritage or FamilyTreeDNA". Not for reading results (use dna-matches-endogamy), the Y/mtDNA level (use y-and-mtdna-lineage-testing) or file transfers (use dna-raw-data-backup-and-transfer). Also triggers on Russian requests: «какой ДНК-тест купить», «можно ли заказать тест из России», «Генотек стоит ли», «кого из родни тестировать первым».
+  Helps decide which genealogical DNA test to buy and from which company, before any results exist — by country (Russia, Israel, Ukraine, Belarus, EU, USA), goal (relatives in the former USSR, the Jewish line, US cousins, paternal or maternal line, an ethnic legend) and budget. Covers who sells where as of November 2026 (MyHeritage and Ancestry not in Russia or Israel; FamilyTreeDNA in Israel; Russian law 43-FZ from 1.09.2026 on genetic data abroad), "test where you want matches", whom to test first, consent, prices and waiting times. Use when the user asks "which DNA test should I buy", "MyHeritage or FamilyTreeDNA". Not for reading results (use interpreting-dna-results or dna-matches-endogamy), the Y/mtDNA level (use y-and-mtdna-lineage-testing) or file transfers (use dna-raw-data-backup-and-transfer). Also triggers on Russian requests: «какой ДНК-тест купить», «можно ли заказать тест из России», «Генотек стоит ли», «кого из родни тестировать первым».
 ---
 
 # Choosing a DNA test: by country, by goal, by order
@@ -60,7 +60,9 @@ Never suggest buying through a friend's address abroad or other workarounds of a
 
 ## Step 5. Money and time (rough, with dates)
 
-| Test | Usual price | Sale price | Waiting |
+Prices below were collected in November 2026 (table last reviewed 14 December 2026). They go out of date fast: **check the current price** on the company's page before you name a number, and always say the date next to any price you give.
+
+| Test | Usual price (Nov 2026, check current price) | Sale price | Waiting |
 |---|---|---|---|
 | AncestryDNA | $39–99 | — | — |
 | MyHeritage | $89 | $19.90–39 (2026 sales) | 18–42 days after the lab receives it |
@@ -70,7 +72,7 @@ Never suggest buying through a friend's address abroad or other workarounds of a
 | Genotek | in roubles, varies | — | ~4 months (forum, 2026) |
 | Whole genome 30x (third-party lab) | ~$300 | — | — |
 
-Say clearly: prices are reference points from forums and blogs with dates, not offers.
+Say clearly: prices are reference points from forums and blogs with dates, not offers. Write them as "about $X as of November 2026, check the current price".
 
 ## Step 6. Give a plan, not a list
 
@@ -84,3 +86,7 @@ End with a short plan for this family, for example:
 - Buying a test that is not sold in their country through workarounds, or sending a sample from Russia abroad after 1 September 2026.
 - Deleting an old kit to "start fresh" instead of keeping all results.
 - Asking AI to "interpret my G25/K13 calculator" and taking the answer as fact about ancestors.
+
+## Related DNA skills
+
+After the results arrive: `interpreting-dna-results` is the entry point for reading percentages, cM and haplogroups; `placing-dna-match-in-tree` decides where one match fits; `dna-match-clustering` sorts matches by grandparent line; `unknown-parentage-dna-search` for an unknown parent; `dna-and-documents-proof` for writing up a proof; `checking-dna-against-tree` for ethnicity against the tree. The first five are in the DNA pack (Agensi); if they are not installed, use `dna-matches-endogamy` and `dna-matches-across-platforms`.

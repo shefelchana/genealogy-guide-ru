@@ -152,6 +152,16 @@
 
 **Через Agensi.** Набор навыков есть и на маркетплейсе Agensi (новые навыки появляются там с задержкой) — агент, подключённый к Agensi, загружает нужный навык сам, без установки файлов: [русское издание](https://www.agensi.io/skills/genealogy-toolkit-russian-edition-ussr-jewish-roots) (подписка с обновлениями) или [разово](https://www.agensi.io/skills/genealogy-toolkit-russian-one-time-ussr-jewish-roots); [английское издание](https://www.agensi.io/skills/jewish-genealogy-toolkit-english-russian-empire-ussr) (подписка) или [разово](https://www.agensi.io/skills/jewish-genealogy-toolkit-one-time-russian-empire-ussr). Здесь, на GitHub, навыки остаются бесплатными и открытыми (CC BY 4.0).
 
+## Что нового в 0.5.20
+
+Ревью навыков 14 декабря 2026 года: маршруты между навыками, сроки годности фактов, короче основные тексты.
+
+- **Пять длинных навыков разделены** на SKILL.md (порядок действий) и `references/` (уроки, случаи, подробности баз): `orchestrating-genealogy-agents`, `reading-archive-scans`, `tracing-revision-records`, `verifying-genealogy-findings`, `soviet-era-records`. Текст перенесён без потерь, в SKILL.md — оглавление перенесённого.
+- **Одна модель ролей:** в `orchestrating-genealogy-agents` таблица «лёгкий режим ↔ команда из семи ролей»; «the researcher» во всех навыках — человек, хозяин проекта.
+- **Маршруты:** ДНК-навыки ссылаются на входной `interpreting-dna-results`, `placing-dna-match-in-tree` и `dna-match-clustering`; `bessarabian-jewish-records` связан с пятью навыками; разведены триггеры «проверь находку» (`verifying-genealogy-findings`) и «вынеси вердикт» (`genealogy-fact-checker`).
+- **Даты у фактов:** адрес USHMM HSV и base.memo.ru проверены 14.12.2026; цены ДНК-тестов, квоты archival.name и расценки архивов помечены «на дату, проверьте».
+- Мелкое: пример `tree.json`, пример писаря «до и после», «аудит транскриптов — только Claude Code», нейтральное «the researcher's other trees».
+
 ## Что нового в 0.5.19
 
 Уроки 12–13 декабря 2026 года ([Процесс с агентами](guide/1-поиск-с-ии/03-процесс-с-агентами.md), раздел 16).

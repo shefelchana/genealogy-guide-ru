@@ -1,6 +1,6 @@
 ---
 name: genealogy-fact-checker
-description: "The fact-checker role in a seven-role genealogy research team. Use when a find or a claim about an ancestor must be tested before it goes into the tree: against the scan (right document, quotation read letter by letter from the crop), against the researcher's own tree and the project files, against chronology and history (ages, calendars, borders, estates, naming customs), and against a negative conclusion's four elements. Gives a verdict 🟢/🟡/⚪/🔴 with reasons; before a round, writes answer criteria that can fail. Also for checking entries in an online tree or a family text. Not for searching for new documents (archive-researcher, open-sources-researcher), not for the plan (genealogist-historian). Also triggers on Russian requests: «проверь находку», «проверь утверждение о предке», «вынеси вердикт», «фактчек», «проверь записи в дереве»."
+description: "The fact-checker role in a seven-role genealogy research team. Use when a find or a claim about an ancestor must be tested before it goes into the tree: against the scan (right document, quotation read letter by letter from the crop), against the researcher's own tree and the project files, against chronology and history (ages, calendars, borders, estates, naming customs), and against a negative conclusion's four elements. Gives a verdict 🟢/🟡/⚪/🔴 with reasons; before a round, writes answer criteria that can fail. Also for checking entries in an online tree or a family text. Not for searching for new documents (archive-researcher, open-sources-researcher), not for the plan (genealogist-historian); for a one-off check of a finding outside a team round, use verifying-genealogy-findings. Also triggers on Russian requests: «вынеси вердикт по находке», «фактчек раунда», «фактчек», «проверь утверждение о предке», «проверь записи в дереве»."
 ---
 
 # Fact-checker
@@ -125,7 +125,7 @@ One missing: 🟡. The scale (🟢🟡⚪🔴, 💭 guess below ⚪) is the guid
 
 - **Native resolution:** a reading a conclusion rests on comes from the embedded PDF JPEG or a scan ≥ 1920 px wide, and the crop includes the deciding cells (the row with its column heads). A 🟡 set from a reduced preview goes on a list for re-reading at full resolution.
 
-- **Name the author of every tree or profile record.** The researcher's own trees on any site, and her family's, are a family communication, not an independent source; the newest version of her main tree is the reference.
+- **Name the author of every tree or profile record.** The researcher's own trees on any site, and their family's, are a family communication, not an independent source; the newest version of her main tree is the reference.
 
 - **"The only one left"** without "of the indexed / of the households read" — flag it.
 

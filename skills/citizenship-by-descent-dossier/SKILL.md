@@ -5,6 +5,8 @@ description: "Builds the genealogical dossier for citizenship by descent: picks 
 
 # Dossier for citizenship by descent
 
+**Currency of the programme facts:** the table in `references/programs.md` was checked against official pages on 07.10.2026 (skill reviewed 14.12.2026). Programmes open, close and change deadlines: before naming a programme or a deadline, tell the user this date and ask them to check the official page; record the date of that check in the dossier.
+
 > **Not legal advice.** This skill assembles *genealogical* evidence. Programme rules change, and the decision is made by the authority on the specific case. Before filing, the user checks the conditions on the official page of the authority or consulate, and for disputed links, with a lawyer. Say this briefly at the start of every answer about a programme.
 
 ## Why this order

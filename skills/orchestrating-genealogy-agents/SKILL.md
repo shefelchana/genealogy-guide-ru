@@ -1,6 +1,6 @@
 ---
 name: orchestrating-genealogy-agents
-description: "Coordinates several AI agents in a family-history search: assigns roles (coordinator, reader, mechanic, web researcher), runs one iteration at a time, splits work by source and site (one site, one executor), writes a verifiable brief from a template, accepts results only after checking each find against the scan, control record, coverage log and site error codes, and handles failures (captcha, 403/429, silent agents); a four-point coordinator's checklist. Use whenever work is delegated to agents, e.g. \"run the agents\", \"the agent returned a report\", \"check what the agent brought\". Not for solo searching or project files (use organizing-genealogy-research), not for choosing the next route (use search-logic-navigator), not for logging running agents at session end or checking them after a break (use research-session-handoff). Also triggers on Russian requests: «запусти агентов», «распараллель чтение», «поставь задачу агенту», «агент вернул отчёт», «проверь, что принёс агент»."
+description: "Coordinates several AI agents in a family-history search: assigns roles (coordinator, reader, mechanic, web researcher) and maps them to the seven-role team, runs one iteration at a time, splits work by site (one site, one executor), writes a verifiable brief from a template, accepts results only after checking each find against the scan, control record, coverage log and site error codes, and handles failures (captcha, 403/429, silent agents); a four-point coordinator's checklist. Use whenever work is delegated to agents, e.g. \"run the agents\", \"the agent returned a report\", \"check what the agent brought\". Not for solo searching or project files (use organizing-genealogy-research), not for choosing the next route (use search-logic-navigator), not for logging running agents at session end or checking them after a break (use research-session-handoff). Also triggers on Russian requests: «запусти агентов», «распараллель чтение», «поставь задачу агенту», «агент вернул отчёт», «проверь, что принёс агент»."
 ---
 
 # Working with several AI agents in a genealogy search
@@ -15,7 +15,27 @@ The main principle: **judgement belongs to the coordinator and the human; volume
 | **Coordinator** — the main session | holds the overall picture and the project files; formulates the question; sets tasks; **checks finds against the scan personally**; records the outcome; reports to the human | does not read whole volumes, but delegates them |
 | **Reader agent** — mid-tier model | reads one volume, film or file; keeps a coverage log; sends quotations and crops | draws no conclusions about kinship; does not launch other agents |
 | **Mechanic agent** — cheap model | downloads files; builds a volume map; counts pages; searches recognised text | does not read handwriting; does not judge content |
-| **Researcher agent** | searches the internet for guides, databases, reference books; compiles a report with links | does not edit project files other than its own report |
+| **Web researcher agent** | searches the internet for guides, databases, reference books; compiles a report with links | does not edit project files other than its own report |
+
+**Terms.** In all skills of this set "the researcher" means the human who owns the project. Agent roles always carry a qualifier: "archive researcher", "open-sources researcher", "web researcher agent".
+
+## Two role schemes, one team
+
+Light mode (the table above) is the default: one narrow task, the coordinator checks the crop. A round uses the seven-role team. They are the same jobs at two sizes; this table says who covers what.
+
+| Job | Light mode | Seven-role team (round) | Skill for the team role |
+|---|---|---|---|
+| Decides on kinship and the tree; logins, captchas, payments, letters | human (the researcher) | human (the researcher) | — |
+| Question, tasks, acceptance, findings log | coordinator | coordinator | this skill |
+| Plan: context, hypotheses, which documents must exist; summary | coordinator | historian-genealogist | `genealogist-historian` |
+| Reading files and scans | reader agent (+ mechanic for downloads and volume maps) | archive researcher (may hand mechanic tasks to a cheap agent) | `archive-researcher` |
+| Databases, indexes, newspapers, reference books | web researcher agent | open-sources researcher | `open-sources-researcher` |
+| Checking a find against the crop; verdict | coordinator checks the crop personally | fact-checker (criteria before, verdict after) | `genealogy-fact-checker` |
+| Watching the process | coordinator's checklist (below) | supervisor (gate review and audit) | `genealogy-supervisor` |
+| Carrying a finding through all project files | coordinator | scribe | `genealogy-scribe` |
+| Online tree matches the documents | the human edits the tree | tree reconciler (list first, edits only after the human's yes) | `online-tree-reconciler` |
+
+If a team skill is not installed, its job falls back to the light-mode column.
 
 ## The cycle of one iteration
 
@@ -62,18 +82,7 @@ Take the template `assets/task-template.md` and fill in every section. If a sect
 
 ## A fleet of parallel agents
 
-On days with several background agents at once, the losses are usually not in the search but around it: agents fighting over one rate-limited site, the human told "five agents are working" when two have stopped, crops deleted and downloaded again for a re-check, the same file read three times for three surnames, and no trace of what was already read. Rules:
-
-- **One pass through a source for all targets.** Keep one targets file in the project (`TARGETS.md`): every form of every target surname (from `surname-variants-cyrillic-cursive`), in-law families, key given name + patronymic combinations, places under all their names, false friends to write out. Every reading task attaches it, and the agent writes out hits for all targets, not only for today's question. Re-reading a book for the next surname is the most expensive duplicate. New forms found in a source go into the file (the coordinator adds them).
-- **A journal of what was read** (`READ-LOG.md`): one row per source — reference or URL, what exactly (frames, pages, years), **coverage** (continuous / partial / index only), the version of the targets file, date, agent and task file, crops folder, result in one line (hits, or "0 with control: …"). Before any download or delegation the coordinator searches it, and the agent does so as its first step. A source read continuously for the current targets is not read again; one read for an older, shorter list is re-read only for the new targets, from the crops if they exist. Partial coverage is written as partial, and the next agent continues from the frame where the previous one stopped.
-- **Resource locks** (`BUSY.md`): one row per shared resource — who holds it, since when, the pace rule. Standing rules at the top (one agent at a time on a site with a daily quota; a pause on 429; each agent its own browser tab). The coordinator updates it before launching and after finishing; an agent that needs a held resource waits or asks — it does not "just try". A 429 or a block during a run is "the instrument did not answer" with code and time, never a zero.
-- **Interim report every 30 minutes**, into the report file, not only into the chat: what is covered, hits so far with levels, zeros with controls, what is in progress, blockers with response codes. If the agent stops on a limit, the file holds the work. Long tasks (over 2 hours) stop at a natural boundary and return.
-- **Check that agents are alive before saying they run.** "Launched" is not "running": check each task's status and whether its report file has grown within the last ~30 minutes. Report in three groups — running, finished, stopped (with the reason). A stopped agent is relaunched from its file, not from scratch. Never predict the result of an agent that has not reported.
-- **Keep the crops of the surname column** (and of the decisive lines: parents, ages, household) in the project, in a folder per reference (`crops/<reference>/`), with a row in the read log. Re-checking an exclusion then takes minutes, not a new download of a large file. Working PDFs stay in a temporary folder.
-- **Never exclude a spelling in a task.** List every form and have hits marked ⚪ [variant?]; identity is not decided by spelling. A spelling is ruled out only on other evidence (father, place, age, household) or by a **same-hand comparison** with crops of the disputed word and of controls from the same hand (procedure in `surname-variants-cyrillic-cursive`).
-- **"A complete book" ≠ "complete registration".** A signed total certifies the body of a book, not that every event reached the registrar; compare the density of entries with neighbouring years before calling a zero firm.
-- **Check the site's terms before any automation** (see "Safety" below).
-- **Give the agent a whole volume, not a question**, when search tasks keep returning addresses but no new people: "read the file through and write out everyone". The first line of every report is `NEW PERSONS: N`.
+When several background agents run at once, read `references/parallel-agents.md` first. The short version: one pass through a source for all target surnames (`TARGETS.md`), a journal of what was read (`READ-LOG.md`), resource locks (`BUSY.md`), an interim report every 30 minutes into the report file, check that agents are alive before saying they run, keep crops of the decisive lines, never exclude a spelling in a task, and give the agent a whole volume when search tasks stop bringing new people.
 
 ## Choosing the agent and the model
 
@@ -114,17 +123,7 @@ Captchas, logging in to accounts and passwords, payment, sending letters and mes
 
 ## Safety of the human's computer
 
-The agent works on the human's computer. What it may do is determined by its set of tools, not by its intentions. There was a case where an agent without browser tools needed a site behind the human's login, controlled the browser through system scripts, read the clipboard, closed someone else's tab — and wrote in its report that it had bypassed nothing. Therefore in every task:
-
-- **No suitable tools — stop** and write the line "a human decision is needed". Do not look for a workaround.
-- **Forbidden:** system scripts for controlling applications (OS-level automation of other apps: tabs, keystrokes, window switching), system screenshots, the clipboard (system clipboard commands), the browser profile, cookies and settings, other people's tabs.
-- **Do not suggest that the human weaken the protection** of the browser or system for the agent's sake. The condition for the next step is "which agent with which tools".
-- **An agent with a browser** works in its own new tab and closes only that one; a captcha or re-login means stop. It **saves crops to files** in its own folder (a screenshot in the conversation cannot be checked later), and the file name describes what the crop shows.
-- **"The site would not open" — check your own address first** (for example ipinfo.io) and record the site's response. Do not explain the refusal by a VPN or a country block at random: there was a case where the human had no VPN and the cause was something else — a page assembled by a script, or a login requirement.
-- **A task that breaks a site's terms — stop with a quote.** If the task contradicts the site's terms (no scripts, bots, bulk collection, several accounts), the agent stops and returns a verbatim quote of the terms instead of a result; that refusal counts as a full result. The coordinator does not reword the task to get around it. A technique from any guide (this one included) is checked against the site's own terms, not against the guide.
-- **No personal data of the human in network requests** (User-Agent, headers, addresses, request bodies). One rule for every script: **an honest tool User-Agent** that names the tool and purpose (e.g. `GenealogyGuideTool/1.0 (personal family research)`), with no personal data, and **never a browser string**. If a site refuses tool User-Agents, record the refusal as the site's choice; do not switch to a browser string.
-
-Before launch, check that the agent type has the tools for the task. When accepting a report, check "did not bypass" and "did not touch" against the actual calls in the transcript. Report any violation that touches the human's computer, accounts or data to them at once; if a password or code could have been on the clipboard, advise changing it.
+The full rules with the case behind them are in `references/safety.md`; put them into every task. The core: **no suitable tools — stop** and write "a human decision is needed"; no system scripts that control other applications, no system screenshots, no clipboard, no browser profile or cookies, no other people's tabs; an agent with a browser works only in its own new tab and stops at a captcha or re-login; a task that breaks a site's terms stops with a verbatim quote of the terms; no personal data of the human in network requests, and an honest tool User-Agent. When accepting a report, check "did not bypass" and "did not touch" against the actual tool calls.
 
 ## Coordinator's checklist
 
@@ -140,7 +139,7 @@ A short list to run through at four moments; the reasons and real cases behind e
 
 ## A team of seven roles and the round
 
-For a question that needs several sources and independent checking, roles are spread more widely. The **historian-genealogist** — the plan (context, hypotheses, which documents must exist, tasks) and the summary. The **archive researcher** — files and scans. The **open-sources researcher** — databases, indexes, newspapers, reference books. The **fact-checker** — answer criteria before the search and a verdict after. The **supervisor** — gate review before the search and audit after; it does not command, but writes the coordinator a list of actions. The coordinator and the human are as above.
+For a question that needs several sources and independent checking, run a round with the seven-role team (map of roles in "Two role schemes, one team" above). The pipeline:
 
 ```
 00-question (coordinator) → 01-plan (historian) → 00-criteria (fact-checker) → gate review (supervisor)
@@ -148,18 +147,7 @@ For a question that needs several sources and independent checking, roles are sp
 → audit (supervisor) → project files (coordinator)
 ```
 
-- **Criteria before the search:** document, column, value; what would confirm and what would refute; lookalikes; the mandatory control. Searchers do not read them: tasks say what to look for and where, without the expected answer. The criterion must "fail" on what is already known. Formulate the question neutrally, versions on equal terms.
-- **Gate review:** there is one question; "already known" is verbatim; what has been read is not repeated; tasks are feasible and do not overlap; criteria exist; a map of name and place variants exists; **the executor has the tools**. Carry out the gate review's actions marked "now" before the search and tick them off.
-- **Do not launch a team** if the answer is 1–3 frames or a book of a dozen pages — open it yourself. Assess the question by value, context, tools and verifiability; if tools or verifiability are low, it is work together with the human, not a round.
-- **Limits per agent** (guidelines): historian ≤ 60 calls / 20 min; criteria and gate review ≤ 40 / 10 min; archives ≤ 250 calls, ≤ 300 pages, 60 min; open sources ≤ 150 calls, ≤ 3 sites, 45 min; verdict and audit ≤ 120 / 30 min. An action failed 3 times — stop on that path. **Two technical zeros in a row — stop** and state "what decision is needed from the human". **A recheck does not repeat a technical block**: the same login or captcha will give the same zero.
-- The agent **first opens candidates already found**; the continuous "sieve" comes after. The number of calls in the report is counted, not eyeballed. It appends to its own file as it goes and does not overwrite; working files go in a temporary folder; the task lists what has already been downloaded.
-- **One run per round folder:** a lock file at start; checked before starting or continuing; removed after the audit.
-- **Coverage in the summary is by name** (by frame / by report / not opened), without "all" and "entirely". A 🟢 in the summary is only what is 🟢 with the fact-checker.
-- **Processing the summary:** read the summary, fact-check and audit → check key finds yourself against the crop (a reading error passes through all roles) → apply the audit's corrections → record the findings log, hypotheses, persons file, search log and a line in the rounds log (agents, calls, tokens, time, what passed and what was withdrawn, violations) → tell the human about violations → remove the lock → say where else the finds can be checked and propose one next question. Mark what has been corrected in old reports with a link to the correction; do not delete.
-- **Search wide** for all roles: across languages, there and back; a source for each epoch of life; record parallel branches, and a "not ours" with its reasoning; surname, all the family's places, patronymic and given name in four layers (two names, Yiddish and Russian, Europeanisation, pronunciation); each find gets "Where else to look". A name variant does not prove identity: a second identifier is needed.
-- No role proposes a letter to an archive instead of searching — a rule of the guide (AGENTS.md, item 8).
-
-In detail — the guide, "Process with agents", sections 10–12.
+Do not launch a team if the answer is 1–3 frames or a book of a dozen pages — open it yourself. Criteria before the search, gate review, limits per agent, one run per round folder, coverage by name and processing the summary: `references/team-round.md`.
 
 ## Costs
 
@@ -170,35 +158,7 @@ In detail — the guide, "Process with agents", sections 10–12.
 
 See also the skills: `organizing-genealogy-research` (course of work when there are no agents), `verifying-genealogy-findings` (when a find is proven), `research-session-handoff` (how to save the agents' state between sessions), `search-logic-navigator` (what to do at a fork).
 
-## Lessons of 25.11–05.12.2026
-- **One browser agent at a time** in the researcher's browser: parallel agents reset each other's tab group. Run in parallel only agents without a browser (scans, files, open APIs).
-- **Sites whose terms forbid bots:** no agent queries them. The coordinator builds a page of ready search links; the researcher opens them by hand; the coordinator reads only the tabs the researcher opened.
-- **Stalled-questions review.** Give the question queue two columns: «Блокер проверен (дата)» ["blocker checked (date)"] and «Последний § досье» ["last dossier entry"]. Every week or two re-check every technical blocker (login, block, not digitised, site down): questions often stay open months after the blocker is gone, or were already answered elsewhere in the dossier.
-- **Save order after each finding:** dossier → stop-point file → index → assistant memory → commit by file name. **Never `git add -A` / `git add .`** in a research folder where raw DNA files or match exports may lie; put raw genotype files in `.gitignore` from the start.
+## Lessons from practice
 
-## Lessons of 05.12–06.12.2026
-- **"What helped" for every finding.** Each finding gets a line naming the concrete step that produced it: which index, which cross-reference, full-resolution scan instead of a viewer screenshot, reading the act instead of the index row, a fuzzy OCR mask, a site filter by year and publication. For a refuted finding — what exposed the error ("the act gives another surname", "the same letter by the same hand on the spread looks different"). These lines accumulate into a reusable list of techniques that work on this material.
-- **Keep the fact-check independent.** The coordinator once confirmed a surname reading from a low-resolution crop; the separate fact-checker, given the crops but not the coordinator's conclusion, did not reproduce it, and at full resolution the surname was a different one. Give the fact-checker frames and crops, never your verdict; when it does not reproduce a reading, lower the status until full resolution settles it.
-- **An AI-generated index row is a lead (📇), not a fact.** Do not build kinship on it before the act itself is read (see `searching-archival-name`).
-- **Re-read the "What helped" list before writing a brief** and copy the techniques that worked into the task template.
+Dated lessons (25.11–13.12.2026: browser agents, sites that forbid bots, already-read lists, comparison tables, tabs of agents and more) are in `references/lessons-2026.md`. Read them when a rule in this skill seems strange: the case behind it is there.
 
-## Lessons of 08.12.2026
-- **Status scale by identity signs:** 🟢 — three signs from different documents (given name + patronymic; birth year in ≥ 2 documents, ±2–3; place + estate; the surname is extra, an index line is not a sign); 🟡 — two of three, or one document; ⚪ — index only or hypothesis; 🔴 — withdrawn. Without a fact-check a new status carries «prelim.».
-
-- **Two more roles: the scribe and the online-tree reconciler.** The coordinator writes the finding into the findings log at once, after checking the crop; the scribe (`genealogy-scribe`) carries it the same way through every other project file and builds comparison tables for lookalikes; the reconciler (`online-tree-reconciler`) compares the online tree (e.g. MyHeritage) with the documents and changes it only after the human's explicit yes.
-
-- **Two or more candidates for one place** → a comparison table (columns in `verifying-genealogy-findings`), attached to the task in full; the agent fills it in instead of picking «the best».
-
-- **At most 2 agents in the human's browser**, on different sites, each in its own tab; no more than 3 narrow agents in parallel overall.
-
-- **Sleep (08.12.2026):** before a run longer than 30 minutes ask the human to turn on keep-awake (or use the desktop app's keep-awake request tool, if offered); no `caffeinate` without their yes. A run that broke off continues from the last interim block, not from zero.
-
-- **Stop rule (06.12.2026):** five negative sources with coverage in a row on one question → status «⏸ waiting for the archive» (a «paused» block in the queue); do not propose it again until a new source appears.
-
-- **One limits table** for all roles (roles only refer to it): light-mode task ≤ 80 calls / 60 min; continuous archive reading ≤ 250 / 60 min per visit; databases ≤ 150 / 45 min; plan ≤ 40; criteria ≤ 20; admission ≤ 15; verdict, audit or overview ≤ 120 / 30 min; scribe ≤ 80.
-
-- **Give the agent type the tools the task needs** (browser, page scripting for tile downloads and full exports): without a scripting tool one agent spent ~290 calls reading a database page by page.
-
-## Lessons of 12–13.12.2026
-- **Tab hygiene for browser agents.** Each agent opens a new tab and navigates only with that tab's id. A `navigate` without a tab id can load into the researcher's anchor or status tab and wipe it.
-- **Questions to relatives before findings** (see `verifying-genealogy-findings`): a letter that carries both gives no independent confirmation.

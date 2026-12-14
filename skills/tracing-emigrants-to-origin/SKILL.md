@@ -40,6 +40,8 @@ description: >-
 - **New York marriage applications 1908–1929**: the full three-page applications (held by the New York City Municipal Archives) give a **more precise birthplace** of the groom and bride than the marriage certificate. An **index** to them is freely available (about 450,000 records, 48 reels; Reclaim The Records — archive.org/details/nycmarriageindex): it gives you the record number. The index itself does not give the place of birth.
 
 ## Where to look (free sources first)
+Once the town is found: for Bessarabia ("Roumania" in documents of the 1920s) continue with `bessarabian-jewish-records`; for Galicia ("Austria", "Poland") with `reading-galician-jewish-records`; for the rest of the former Russian Empire with `identifying-places` and `tracing-revision-records`.
+
 FamilySearch (censuses, naturalizations, manifests, death certificates of many states), Steve Morse One-Step (search of Ellis Island manifests), state websites (for example Missouri death certificates), NARA, Find a Grave/JOWBR, Canada — the database "Immigrants from the Russian Empire 1898–1922", Israel — naturalization in the State Archive.
 
 ## What to record

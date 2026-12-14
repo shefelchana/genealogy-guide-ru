@@ -22,7 +22,7 @@ One row — one document or one honest zero.
 
 A **zero with coverage** is a row too: "volume 1 read in full — no Mordko", "all 1891 births of the parish read — the couple is not there". A zero without coverage ("searched, didn't find") does not go into the catalogue: it is not a result but a line of the search log. Details: the guide's "False zero" section.
 
-For the showcase — the `sources` array (schema: `building-research-showcase/references/data-schema.md`). For the project — a table in the source register with extra fields "where the scan is", "where the conclusion is (§)", "date checked".
+For the showcase — the `sources` array (schema: `building-research-showcase/references/data-schema.md`, if that skill is installed). For the project — a table in the source register with extra fields "where the scan is", "where the conclusion is (§)", "date checked".
 
 ## 2. People catalogue
 
