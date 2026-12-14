@@ -3,6 +3,10 @@
 > Every change to the guide by date, newest first, taken from the repository's commit history. The page is rebuilt automatically with the site. A summary by version is in "What's new" on the [main page](README.md). Commit messages are in the language of the change (Russian or English).
 
 
+## 14 December 2026
+
+- 0.5.19: уроки 12–13.12 — имя в честь умершего без кругового довода, пометы GEDCOM, вопросы родне до находок, указатели на сайтах архивов, FamilySearch «Изображения», номер акта → кадр, карта тома контрольными кадрами, Ложный ноль 54–55, письмо совпаденца → свои выгрузки, вкладки агентов, маски без подписки ([5646ef8](https://github.com/shefelchana/genealogy-guide-ru/commit/5646ef8))
+
 ## 11 December 2026
 
 - 0.5.18: соцсети и форум без участия исследователя, «Дорога памяти», ложный ноль 52–53 ([5ba0c1e](https://github.com/shefelchana/genealogy-guide-ru/commit/5ba0c1e))
