@@ -83,7 +83,7 @@ There is no nationwide name database: each hevra kadisha has its own. Search **i
 
 ## 5. USA and the rest of the world
 
-- **Find a Grave** (findagrave.com): memorials with photos; a memorial has a photo request for volunteers (needs an account, done by a human) [did not open: 403; from search results].
+- **Find a Grave** (findagrave.com): memorials with photos; a memorial has a photo request for volunteers (needs an account, done by a human) [did not open: 403; from search results]. In December 2026 a reader worked with it live: each collection has its own script (a cemetery in a Russian town is in Latin transliteration), only the numeric `locationId` counts, two of four query routes gave false zeros, full-size photos via `&size=photos2000` [reader's experience]; details in `burial-sweep-lessons.md`.
 - **BillionGraves**: photos with GPS; the app supports the Jewish calendar [from search results].
 - **JGSNY: burial society plots** (jgsny.org/searchable-databases/burial-society-databases) [opened]: more than 10,600 records from nearly 100 cemeteries in New York, Long Island, Westchester and northern New Jersey; plots of landsmanshaft societies, synagogues, family circles and trade unions. Search by society name, cemetery, keyword or **shtetl** (from 3 characters). There are plot plans and a directory of cemeteries.
 - **Geni, cemetery projects**: for example "Jewish Cemeteries Online", "London Jewish Cemeteries", and hometown-society projects with plots in Long Island cemeteries [from search results; Geni pages are closed by Incapsula protection].
